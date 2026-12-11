@@ -1,0 +1,20 @@
+---
+title: "WLF 5450: Wildlife Habitat Ecology"
+---
+
+I taught WLF 5450: *Wildlife Habitat Ecology* at the University of Idaho in Spring 2026. I co-taught the course with [Dr. Janet Rachlow](https://rachlowlab.weebly.com/), and I primarily ran an optional 1-credit section focused on quantitative methods.
+
+## Teaching History
+
+- Spring 2026
+
+## Description
+
+Understanding how animals relate to the environment is a fundamental 
+ecological phenomenon that shapes species distributions, abundances, and interactions.  An understanding of wildlife – habitat relationships also is necessary to evaluate ways to manage or restore habitats.  In this course, we will explore the concept of habitat, biotic and abiotic factors that influence habitat relationships, and how researchers quantify relationships between animals and their habitats.
+
+## Objectives
+1. Gaining a familiarity with the foundational concepts in habitat ecology
+2. Exploring ecological and functional processes as they relate to wildlife-habitat relationships;
+3. Understanding how animals choose habitats and why
+4. Improving knowledge about study design and analysis of resource selection data

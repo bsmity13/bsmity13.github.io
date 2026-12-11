@@ -1,0 +1,17 @@
+{
+  "hash": "58d73e0b706f25ee9a05f7f816508656",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Research\"\n---\n\nMy research ideas\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n",
+    "supporting": [
+      "research_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

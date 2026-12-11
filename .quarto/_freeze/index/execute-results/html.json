@@ -1,0 +1,15 @@
+{
+  "hash": "1c5b3b4668eb3fd57dee604f8a69ddd4",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Brian J. Smith, PhD\"\npage-layout: full\ntoc: false\n\nabout:\n  id: about-slot\n  template: trestles\n  image: \"img/test.jpg\"\n  image-width: 60%\n  image-shape: round\n  links:\n    - icon: envelope\n      text: E-mail\n      href: mailto:brianjs@uidaho.edu    \n    - text: \"{{< fa brands google-scholar >}} Google Scholar\"\n      href: https://scholar.google.com/citations?user=iAOd_CwAAAAJ&hl=en\n      target: _blank\n    - text: \"{{< fa brands orcid >}} ORCID\"  \n      href: https://orcid.org/0000-0002-0531-0492\n      target: _blank\n    - text: \"{{< fa brands researchgate >}} ResearchGate\"\n      href: https://www.researchgate.net/profile/Brian-Smith-50\n      target: _blank    \n    - text: \"{{< fa brands github >}} GitHub\"\n      href: https://github.com/bsmity13/\n      target: _blank\n---\n\n:::{#about-slot}\n\nThanks for your interest in my work.\n\nTo learn more about Quarto websites visit <https://quarto.org/docs/websites>.\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n\n## Education\n\nBlah\n\n:::\n\n## Content",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

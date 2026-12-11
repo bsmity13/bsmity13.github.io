@@ -1,0 +1,12 @@
+---
+title: "News Archive"
+listing: 
+  contents: 
+    - "news/*.qmd"
+  type: default
+  sort: 
+    - "date desc"
+    - "title asc"
+---
+
+News archive (only most recent 3 are displayed on home page).

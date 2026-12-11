@@ -1,0 +1,7 @@
+---
+title: "Website Inspiration Credits"
+---
+
+This is a [Quarto Website](https://quarto.org/docs/websites/) created in RStudio. If you are interested in the source code that creates this website, feel free to checkout the [GitHub repo for this site](https://github.com/bsmity13/bsmity13.github.io/).
+
+Parts were inspired by the [Quarto Academic Website Template](https://github.com/drganghe/quarto-academic-website-template) adapted by [Dr. Gang He](http://drganghe.github.io/). Dr. He also provides links to some other useful resources [here](https://drganghe.github.io/quarto-academic-site-examples.html).

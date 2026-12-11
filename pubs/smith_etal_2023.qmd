@@ -1,0 +1,29 @@
+---
+title: "Elk DDHS" 
+image: "https://onlinelibrary.wiley.com/cms/asset/ae171b55-f4be-440e-af5e-23e56675382e/ele14155-fig-0005-m.png"
+author: "Brian J. Smith"
+description: "Smith et al. 2023. *Ecology Letters*."
+date: "2022-12-26"
+categories: [pubs] 
+default-image-extension: ""
+---
+
+![Fig. 5 from Smith et al. 2023]({{< meta image >}}){width=80% fig-align="center"}
+
+"Density-dependent habitat selection alters drivers of population distribution in northern Yellowstone elk."
+
+*Ecology Letters*
+
+[Publisher Page](https://doi.org/10.1111/ele.14155){.btn .btn-outline-primary .btn-lg}
+
+## Quick Summary
+
+Habitat selection and population dynamics are intertwined -- especially through density dependent habitat selection (DDHS). Here, we showed that DDHS changes the balance of the food-safety tradeoff and changes population distribution.
+
+## Abstract
+
+Although it is well established that density dependence drives changes in organismal abundance over time, relatively little is known about how density dependence affects variation in abundance over space. We tested the hypothesis that spatial trade-offs between food and safety can change the drivers of population distribution, caused by opposing patterns of density-dependent habitat selection (DDHS) that are predicted by the multidimensional ideal free distribution. We addressed this using winter aerial survey data of northern Yellowstone elk (*Cervus canadensis*) spanning four decades. Supporting our hypothesis, we found positive DDHS for food (herbaceous biomass) and negative DDHS for safety (openness and roughness), such that the primary driver of habitat selection switched from food to safety as elk density decreased from 9.3 to 2.0 elk/km^2^. Our results demonstrate how population density can drive landscape-level shifts in population distribution, confounding habitat selection inference and prediction and potentially affecting community-level interactions.
+
+## Code and Data
+
+Code and data for this manuscript are available on [GitHub](https://github.com/bsmity13/elk_ddhs), archived via Zenodo ([DOI: 10.5281/zenodo.6687904](https://doi.org/10.5281/zenodo.6687904)).

@@ -1,0 +1,13 @@
+---
+title: "Reviews back on Elk Risk-taking" 
+image: "/img/risk_taking_sm.jpg"
+author: "Brian J. Smith"
+description: "Peer reviews back on our elk risk-taking manuscript."
+date: "2026-10-21"
+categories: [news] 
+default-image-extension: ""
+---
+
+I'm excited to have gotten peer reviews back from *Ecology Letters* on my [elk risk-taking manuscript](/pubs/smith_etal_risk-taking.qmd)!
+
+The editor has dubbed it a "major revision," but the reviewers were generally very positive and have provided us with some useful feedback.

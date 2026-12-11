@@ -1,0 +1,25 @@
+---
+title: "BCB 4200/5200: Foundations of Data Visualization"
+---
+
+I have been teaching BCB 4200/5200: *Foundations of Data Visualization* at the University of Idaho since 2026.
+
+You can visit the course website for more details: [BCB 5200](https://bsmity13.github.io/BCB5200).
+
+## Teaching History 
+
+- Spring 2026
+- Spring 2027
+
+## Description
+
+This class will help students establish a core understanding of data visualization. We will consider how data type (including tabular, network, and spatial data) interacts with visualization task to guide design choices. Diverse types of visual encodings and how they relate to human perception will be presented, along with practical exercises using the R programming language. Upon completion of the course, students will understand WHY particular visualization approaches are effective for a given data set and HOW to implement those visualizations using R. The course is designed to be “discipline agnostic” – each student is encouraged to use data sets that they deem important/interesting. The goal is to have students learn how to develop visualizations that are relevant to their own disciplinary interests.
+
+## Objectives
+
+1. Describe and manipulate tabular, network, and spatial data; transform these data into a form suitable for visualization.
+2. Analyze data visualization design choices related to marks and channels, spatial arrangement, and components of color.
+3. Design new data visualizations with appropriate use of visual channels for tabular, network, and spatial data with quantitative and categorical attributes.
+4. Implement their data visualization designs using existing tools in R (or other toolkits preferred by the student).
+5. Explain whether a visual encoding is perceptually appropriate for a specific combination of task and data.
+6. Demonstrate their skills with at least two novel visualizations suitable for inclusion in an online Data Science Portfolio.

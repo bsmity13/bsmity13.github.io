@@ -1,0 +1,59 @@
+project:
+  type: website
+  output-dir: docs
+  
+execute:
+  cache: true
+
+website:
+  title: "Brian J. Smith, PhD"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: About Me
+        menu: 
+          - href: about.qmd
+            text: About Me
+          - href: "/CV/Smith_CV 2026-12.pdf"
+            text: CV
+      - text: Research
+        menu:
+          - href: research_interests.qmd
+            text: "Research Interests"
+          - href: research_everglades.qmd
+            text: "Everglades Reptiles"
+      - text: "Teaching"
+        menu:
+          - text: Curricular Courses
+            href: teaching_courses.qmd
+          - text: Workshops
+            href: teaching_workshops.qmd
+      - href: pubs.qmd
+        text: Publications
+      - href: blog.qmd
+        text: Blog
+        
+  page-footer: 
+    left: "[Brian J. Smith](https://bsmity13.github.io/) &copy; <script>document.write(new Date().getFullYear())</script>" 
+    center: "A [Quarto Website](https://quarto.org/docs/websites) designed by Brian J. Smith ([credits](/credits.qmd))"
+    right:  
+      - icon: github
+        href: https://github.com/bsmity13.github.io
+        target: _blank
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+    link-external-icon: true
+    link-external-newwindow: true
+    
+filters: 
+  - wrapped
+
+
+

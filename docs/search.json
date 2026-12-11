@@ -1,0 +1,9 @@
+[
+  {
+    "objectID": "credits.html",
+    "href": "credits.html",
+    "title": "Website Inspiration Credits",
+    "section": "",
+    "text": "This is a Quarto Website created in RStudio. If you are interested in the source code that creates this website, feel free to checkout the GitHub repo for this site.\nParts were inspired by the Quarto Academic Website Template adapted by Dr. Gang He. Dr. He also provides links to some other useful resources here."
+  }
+]

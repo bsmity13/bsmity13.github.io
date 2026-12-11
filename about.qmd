@@ -1,0 +1,58 @@
+---
+title: "About Me"
+---
+
+## Career Path
+
+
+### Undergraduate
+
+![Brian in Namibia with an African python (2008). Foreshadowing things to come!](/img/namibia_python.jpg){.wrap-right width="35%"}
+
+I grew up in Florida, and I attended the University of Florida as an undergraduate. I was originally an engineering major (because I was good at math!), but it never felt right. When I switched to [Wildlife Ecology and Conservation](https://wec.ifas.ufl.edu/), I knew I'd found the right place. My first internship (and eventual tech job) was radio-tracking Florida black bears in wildland-urban interface of Ocala National Forest. I studied abroad in Namibia, based at Cheetah Conservation Fund, which was a transformational experience; I have been back to Africa on four other occasions since then. I knew as an undergrad that I loved not only the wildlife field but also science (*writ large*), and I wanted to work toward a PhD and become an academic.
+
+---
+
+### Technician Jobs and Master's Degree
+
+![A Burmese python in Everglades National Park. Photo by BJS.](/img/python_water.jpg){.wrap-left width="35%"}
+
+After graduating with a bachelor's degree, I was interested in gaining more experience through field technician jobs. I worked for six months on swift foxes in South Dakota, one summer on gray wolves in Idaho, and then I started thinking about applying to grad school. I did not want to go back to Florida; I wanted to stay in the West. But for a short time, I decided to take a job radio-tracking Burmese pythons in the Everglades while I started applying for grad school. [I worked on Burmese pythons for almost 10 years.](/research_everglades.qmd)
+
+I returned to UF for my master's in Wildlife Ecology and Conservation, advised by [Dr. Christina Romagosa](https://scholar.google.com/citations?user=Zu7Mw6wAAAAJ&hl=en&oi=ao). My thesis was on the spatial ecology of Burmese pythons.
+
+---
+
+### Data Analyst
+
+After finishing my MS, I stayed in South Florida for another three years working as a contractor to USGS in a Scientist III position. My job was largely as a data analyst, working with USGS scientists and mentoring grad students, and I led statistical analyses on many different publications during that time. All the while I was on the lookout for the right PhD program (preferably outside of Florida!).
+
+---
+
+### PhD
+
+![Brian with an elk antler outside of Yellowstone NP.](/img/brian_yellowstone.jpg){.wrap-right width="35%"}
+
+The right opportunity came along in 2019, when I applied for a competitive position with Drs. [Dan MacNulty](https://scholar.google.com/citations?user=3LyDZIIAAAAJ&hl=en&oi=ao) and [Tal Avgar](https://scholar.google.com/citations?user=4o0rUEoAAAAJ&hl=en&oi=ao) at Utah State University. My dissertation focused on the demographic costs of avoiding predation risk, and I worked on elk in northern Yellowstone, which face predation risk from wolves and cougars (in the winter, when bears are hibernating).
+
+---
+
+### Post-doc
+
+After my PhD, I worked as a post-doctoral researcher and "Movement Data Specialist" with [Dr. Kezia Manlove](https://scholar.google.com/citations?user=LGGhe8EAAAAJ&hl=en&oi=ao) at Utah State University. We worked on several projects helping to provide managers at the Bureau of Land Management and the Utah Division of Wildlife Resources with state-of-the-art information on wildlife space use for management decisions. We also worked on using [generalized additive models to fit step selection functions](/pubs/smith_etal_gam.qmd) in systems where habitat selection strengths vary seasonally. During this time I moved to Moscow, ID, and worked remotely.
+
+---
+
+### Lecturer
+
+Living in Moscow, I began working with the University of Idaho. I started by teaching workshops for graduate students, and then I started teaching undergraduate classes ([WLF2200](/teaching/wlf2200.qmd), [NR3210](/teaching/nr3210.qmd), [WLF3700](/teaching/wlf3700.qmd)) and graduate classes ([WLF5450](/teaching/wlf5450.qmd), [BCB5200](/teaching/bcb5200.qmd)). With Washington State University only 8 miles away across the border, I also started mentoring grad students and teaching ([SOE446](/teaching/soe446.qmd), [SOE441](/teaching/soe441.qmd)) at WSU.
+
+I am passionate about both teaching and research, and I am currently looking for a tenure-track faculty position. I hope to stay in the West and contribute to both basic and applied science. 
+
+---
+
+## Personal Interests
+
+A few of my personal hobbies include wildlife photography, hiking and hunting, and ice hockey. 
+
+If you'd like to see some of my photos, you can visit [my Flickr page](https://www.flickr.com/photos/bsmity13).

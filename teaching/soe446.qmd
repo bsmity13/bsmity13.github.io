@@ -1,0 +1,22 @@
+---
+title: "SOE 446: Wildlife Habitat Ecology"
+---
+
+I taught SOE 446: *Wildlife Habitat Ecology* at Washington State University in Spring 2026.
+
+
+## Teaching History
+
+- Spring 2026
+
+## Course Description
+
+The ecology of how wildlife use, respond to, and affect resources in their environment. 
+
+## Objectives
+
+1. Understand the theoretical foundations of why habitat use and selection matter for wildlife conservation and management.
+2. Understand the common analytical tools that wildlife ecologists use to quantify species-habitat associations and develop practical proficiency in analyzing species-habitat associations using the R statistical programming language and geographic information systems (GIS).
+3. Develop proficiency in reporting findings in habitat ecology in written form.
+4. Develop proficiency in reporting findings in habitat ecology in oral presentation form.
+5. Learn about how agencies manage habitat to support wildlife populations.

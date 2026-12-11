@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Brian J. Smith">
+<meta name="dcterms.date" content="2026-12-02">
+<meta name="description" content="Why is habitat selection so hard?">
+
+<title>Help! SSFs are hard! – Brian J. Smith, PhD</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Brian J. Smith, PhD</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about-me" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About Me</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about-me">    
+        <li>
+    <a class="dropdown-item" href="../about.html">
+ <span class="dropdown-text">About Me</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../CV/Smith_CV 2026-12.pdf">
+ <span class="dropdown-text">CV</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="../research_interests.html">
+ <span class="dropdown-text">Research Interests</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../research_everglades.html">
+ <span class="dropdown-text">Everglades Reptiles</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-teaching" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Teaching</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-teaching">    
+        <li>
+    <a class="dropdown-item" href="../teaching_courses.html">
+ <span class="dropdown-text">Curricular Courses</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../teaching_workshops.html">
+ <span class="dropdown-text">Workshops</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../pubs.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#why-is-habitat-selection-hard" id="toc-why-is-habitat-selection-hard" class="nav-link active" data-scroll-target="#why-is-habitat-selection-hard">Why is habitat selection hard?</a>
+  <ul class="collapse">
+  <li><a href="#gis" id="toc-gis" class="nav-link" data-scroll-target="#gis">GIS</a></li>
+  <li><a href="#data-managementcomputing" id="toc-data-managementcomputing" class="nav-link" data-scroll-target="#data-managementcomputing">Data management/computing</a></li>
+  <li><a href="#programming" id="toc-programming" class="nav-link" data-scroll-target="#programming">Programming</a></li>
+  <li><a href="#statistics" id="toc-statistics" class="nav-link" data-scroll-target="#statistics">Statistics</a></li>
+  <li><a href="#mathematics" id="toc-mathematics" class="nav-link" data-scroll-target="#mathematics">Mathematics</a></li>
+  <li><a href="#ecology" id="toc-ecology" class="nav-link" data-scroll-target="#ecology">Ecology</a></li>
+  </ul></li>
+  <li><a href="#are-there-solutions" id="toc-are-there-solutions" class="nav-link" data-scroll-target="#are-there-solutions">Are there solutions?</a>
+  <ul class="collapse">
+  <li><a href="#undergraduate-training" id="toc-undergraduate-training" class="nav-link" data-scroll-target="#undergraduate-training">Undergraduate Training</a></li>
+  <li><a href="#more-mentors" id="toc-more-mentors" class="nav-link" data-scroll-target="#more-mentors">More Mentors</a></li>
+  <li><a href="#online-resources" id="toc-online-resources" class="nav-link" data-scroll-target="#online-resources">Online Resources</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Help! SSFs are hard!</h1>
+  <div class="quarto-categories">
+    <div class="quarto-category">blog</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    Why is habitat selection so hard?
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Brian J. Smith </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 2, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Over the last half decade (especially since <a href="../teaching_workshops.html#online-webinars">this webinar</a>), I have gotten countless emails from graduate students that go something like this:</p>
+<blockquote class="blockquote">
+<p>Dear Dr./Mr.&nbsp;Smith,<br>
+I am a graduate student working on &lt;name the species&gt; at &lt;a university&gt;. I’m trying to use integrated step selection analysis to understand habitat selection, but I have no idea what I’m doing. I found your materials online. I’m really sorry to bother you, I’m sure you’re really busy, but no one at my university knows how to do this. Is there any way we could have a short meeting?</p>
+</blockquote>
+<p>My heart melts a little bit every time I read an email like this. Working with students is the most rewarding thing I do, and I’ve always done my best to make time for these requests. Unfortunately, I’m only one person, and with the gobs of animal tracking data (<a href="https://doi.org/10.1126/science.aaa2478">Kays et al.&nbsp;2015</a>, <a href="https://doi.org/10.1126/science.abg1780">Nathan et al.&nbsp;2022</a>) coming in around the globe, there are a lot of confused graduate students. Location data is one of the easiest ways for the public to relate to what we do as wildlife ecologists, but it’s really difficult to analyze.</p>
+<p>To me, this begs the question: <strong>why is this so hard?</strong> Here’s my perspective.</p>
+<section id="why-is-habitat-selection-hard" class="level2">
+<h2 class="anchored" data-anchor-id="why-is-habitat-selection-hard">Why is habitat selection hard?</h2>
+<p>I typically begin classes in which I’m teaching habitat selection with a disclaimer: <strong>this is going to be hard</strong>. I’ve identified several reasons why most graduate students in ecology and natural resources feel overwhelmed when they’re trying to learn about habitat selection, especially when considering animal movement (e.g., SSFs). I think it comes down to that fact that this field requires skills from diverse other fields of STEM, and not necessarily beginner-level skills either:</p>
+<ol type="1">
+<li>GIS (geographic information systems)</li>
+<li>Data management/computing</li>
+<li>Programming</li>
+<li>Statistics</li>
+<li>Mathematics</li>
+<li>Ecology</li>
+</ol>
+<section id="gis" class="level3">
+<h3 class="anchored" data-anchor-id="gis">GIS</h3>
+<p>Many universities offer entire degrees or certificates in geographic information systems (GIS). Some students – even undergraduates – gain impressive GIS skill sets, but some do not. Many students from the latter group teach themselves; they figure out how to use a program like <a href="https://www.qgis.org/">QGIS</a> or the ecosystem of <a href="https://r-spatial.org/projects/">geospatial packages in R</a>, and they may acquire some bad habits or hidden knowledge gaps along the way.</p>
+<p>When I teach habitat selection workshops, I typically have to assume a baseline amount of GIS knowledge. I assume students know things about:</p>
+<ul>
+<li>Coordinate reference systems (CRS) and projections</li>
+<li>Planar vs.&nbsp;geographic coordinates</li>
+<li>Raster vs.&nbsp;vector data</li>
+<li>Importing non-spatial (e.g., spreadsheet) data types into a GIS</li>
+</ul>
+<p>But any small knowledge gap here might actually leave a student feeling left lost in the first few minutes of trying to apply workshop code to their own data. For example, people often find themselves with raster data for their covariates in a different CRS than their animal location data. When you try to attach the covariates and get nothing back, it can be a disheartening experience.</p>
+</section>
+<section id="data-managementcomputing" class="level3">
+<h3 class="anchored" data-anchor-id="data-managementcomputing">Data management/computing</h3>
+<p>Speaking of raster covariates, working with large amounts of spatial data is often the first time students run into real computing issues. For example, the <a href="https://rangelands.app/">Rangeland Analysis Platform</a> provides annual <a href="https://rangelands.app/products/#cover">percent cover</a> estimates for six cover types. The annual estimates are currently available from 1986 – 2025. If you view the directory with the GeoTIFFs <a href="https://rangeland.ntsg.umt.edu/data/rap/rap-vegetation-cover/v3/">here</a>, you’ll notice there are 40 GeoTIFFs and each one is nearly 40 GB! The full dataset is nearly 1.5 TB, which is more space than a most students would have available on a laptop hard drive. Often, they only need a small piece of each of these rasters over a small number of years, but the workflow of downloading each raster and then cropping it becomes prohibitive. Most wildlife ecologists rarely get into the realm of actual <a href="https://en.wikipedia.org/wiki/Big_data">Big Data</a>, but large amounts of spatial data can approach it.</p>
+<p>These large amounts of data force us to think differently about how we organize our files, where we store things, how we back them up, and how we publish them. Furthermore, they may push the limits of what a laptop can hold in RAM. This is sometimes the first time students have had to understand the differences between hard drive space, RAM, and cloud storage. Sometimes, students are even steered towards their university’s <a href="https://en.wikipedia.org/wiki/High-performance_computing">high-performance computing</a> resources, which require an entirely different level of tech savvy to navigate.</p>
+</section>
+<section id="programming" class="level3">
+<h3 class="anchored" data-anchor-id="programming">Programming</h3>
+<p>Whether you have data management issues or not, eventually, you’re going to need to write some computer code to analyze habitat selection. Our field overwhelmingly uses R, and there are at least 58 R packages specific to animal movement (<a href="https://doi.org/10.1111/1365-2656.13116">Joo et al.&nbsp;2020</a>).</p>
+<p>I’m sure I don’t need to explain that beginners find programming difficult. Unfortunately, our field rarely teaches programming, per se. Students typically pick up bits of programming know-how while they’re learning statistics. Most users are at least somewhat self-taught through the process of struggling through their own thesis, and they pickup bad habits along the way. If the code runs, they assume it worked.</p>
+<p>New R users often lack the vocabulary to precisely understand or even question how their code works. Confusing topics for R beginners include:</p>
+<ul>
+<li>Objects, especially:
+<ul>
+<li>modes of atomic objects</li>
+<li>dimensionality (e.g., <code>vector</code>, <code>matrix</code>, <code>array</code>)</li>
+<li>a <code>data.frame</code> is not a <code>matrix</code></li>
+<li>a <code>data.frame</code> is a <code>list</code></li>
+<li>the range of other things a <code>list</code> can do</li>
+<li><code>S3</code> and <code>S4</code> object classes</li>
+</ul></li>
+<li>Quotation marks, especially if they’re using <code>tidyverse</code></li>
+<li>Subsetting with <code>[</code> and <code>[[</code></li>
+<li>Iteration, especially:
+<ul>
+<li>Do I really have to learn a <code>for</code> loop?</li>
+<li>Now that I’ve finally learned a <code>for</code> loop, why are you telling me I should use <code>lapply()</code>?</li>
+</ul></li>
+<li>Functions</li>
+<li>Piping (either the tidyverse pipe <code>%&gt;%</code> or the new-ish base R pipe <code>|&gt;</code>)</li>
+<li>Style (“Who cares what my script looks like?”)</li>
+<li>Comments (“I know what I’m trying to do here…”)</li>
+<li>and many more</li>
+</ul>
+</section>
+<section id="statistics" class="level3">
+<h3 class="anchored" data-anchor-id="statistics">Statistics</h3>
+<p>Students have a hard time learning programming when we only teach it alongside statistics. Students also have a hard time learning statistics when we only teach it alongside programming. Statistics is hard in its own right.</p>
+<p>I have always been quantitatively inclined. I love math, and I was immediately drawn to stats as a tool in science. During my masters, I sat down to analyze a simple dataset. I had taken two statistics classes as an undergraduate and completed my first statistics class as a graduate student. I had no idea where to start.</p>
+<p>General introductory stats classes at universities spend a lot of time on null hypothesis significance testing, especially in the context of experimental data with continuous response variables. Students learn t-tests, ANOVA, and maybe linear regression. The emphasis is often on the inferential decision (p &lt; 0.05?) rather than quantifying patterns (e.g., effect sizes) and understanding the fundamental randomness (not all R<sup>2</sup> <em>should be</em> 0.99). This approach doesn’t translate well to wildlife ecology, so graduate students can struggle with connecting their introductory stats classes to GLMs and mixed models. They find themselves looking for strict rules rather than understanding that analysis is the art of navigating trade-offs (and that <em>all models are wrong</em>).</p>
+<p>But then we arrive at habitat selection models. Resource selection functions (RSFs) and step selection functions (SSFs) are their own models, with their own likelihoods. But in practice (conditional) logistic regression serves as a convenient fitting “trick” for approximating the likelihood of RSFs and SSFs (under certain conditions). Practitioners see <code>glm(..., family = binomial())</code> and think, “Oh, logistic regression, I know that.” Unfortunately, they then proceed to make a series of mistakes because these models are <strong>not</strong> logistic regression. This misunderstanding was a main reason we wrote “A ‘How to’ guide for interpreting parameters in habitat-selection analyses” (<a href="https://doi.org/10.1111/1365-2656.13441">Fieberg et al.&nbsp;2021</a>).</p>
+<p>Habitat selection models often have other complexities, too. Things like residual spatial autocorrelation, repeated measures of individuals, etc. The solutions require more advanced statistics, far removed from the general introduction they got as new grad students.</p>
+</section>
+<section id="mathematics" class="level3">
+<h3 class="anchored" data-anchor-id="mathematics">Mathematics</h3>
+<p>And it’s not just hard stats – there’s other hard math.</p>
+<p>Random walks underlie most of what we do in the field of animal movement. Random walks can have bias and/or correlation, and there are many ways to conceptualize both. There are discrete time random walks, like those that underpin SSFs. But there are also continuous time random walks, specified as differential equations. You thought <a href="https://en.wikipedia.org/wiki/Brownian_motion">Brownian motion</a> and <a href="https://en.wikipedia.org/wiki/Ornstein%E2%80%93Uhlenbeck_process">Ornstein-Uhlenbeck processes</a> were just for physicists? An Ornstein-Uhlenbeck process on position gives a biased random walk (with attraction toward a centroid) but an Ornstein-Uhlenbeck process on velocity gives a correlated random walk (with attraction to a direction and speed). Want to calculate step lengths and turn angle from GPS points? <a href="https://bsmity13.github.io/trig_review/">Better freshen up on trigonometry</a>.</p>
+</section>
+<section id="ecology" class="level3">
+<h3 class="anchored" data-anchor-id="ecology">Ecology</h3>
+<p>For most of the students I hear from, ecology – whether basic or applied – is their main interest. They know ecology is hard, but this is the kind of hard they signed up for. I don’t mean to write a comprehensive description of why ecology is hard (<a href="https://dynamicecology.wordpress.com/2016/03/02/why-ecology-is-hard-and-fun-multicausality/">maybe check this out instead</a>); rather, I’ll point out some things that I think are often overlooked in habitat selection analyses. These are not just challenges but also opportunities.</p>
+<section id="correlation-is-not-causation" class="level4">
+<h4 class="anchored" data-anchor-id="correlation-is-not-causation">Correlation is not causation</h4>
+<p>The undergraduates I teach know this. A habitat selection model might tell you that (given a particular context) a particular critter is 3 times more likely to select forest over grassland. But that is correlative, not causal. Are they in the forest for the shade? That pattern is not likely to hold at night. Are they there to avoid predation risk? Probably depends on the predator. Are they there because the understory has lots of food? Not all understories are created equal. The model quantifies correlation, but we still need good study design and the hypothetico-deductive method if we want to develop understanding of process from patterns.</p>
+</section>
+<section id="fitness-consequences" class="level4">
+<h4 class="anchored" data-anchor-id="fitness-consequences">Fitness consequences</h4>
+<p>Habitat selection theory (<a href="https://doi.org/10.2307/1936707">Rosenzweig 1981</a>) is built on the assumption that habitat selection has strong fitness consequences. Yet we rarely have data on fitness (or any reasonable proxy) to go along with our individual tracking data. Sometimes, organisms exhibit maladaptive habitat selection (<a href="https://en.wikipedia.org/wiki/Ecological_trap">an ecological trap</a>; <a href="https://doi.org/10.1016/S0169-5347(02)02580-6">Schlaepfer et al.&nbsp;2002</a>). Sometimes, populations experience <a href="https://en.wikipedia.org/wiki/Source%E2%80%93sink_dynamics">source-sink dynamics</a> (<a href="https://doi.org/10.1086/284880">Pulliam 1988</a>). Because habitat selection is density-dependent (<a href="../pubs/smith_etal_2023.html">see my work on this</a>), there should be a link between habitat selection and population dynamics (e.g., <a href="https://doi.org/10.7208/chicago/9780226125534-045">Fretwell and Lucas 1970</a>, <a href="https://doi.org/10.1086/285137">Rosenzweig et al.&nbsp;1991</a>, <a href="https://doi.org/10.1890/14-2244.1">Matthiopoulos et al.&nbsp;2015</a>).</p>
+</section>
+<section id="context-dependence" class="level4">
+<h4 class="anchored" data-anchor-id="context-dependence">Context dependence</h4>
+<p>Speaking of density-dependence, habitat selection <a href="https://www.imdb.com/title/tt0107290/quotes/?item=qt0463111"><em>suffers from a deplorable excess of</em></a> context dependence. Yes, habitat selection <a href="../pubs/smith_etal_2023.html">depends on population density</a>. It also depends on a lot of other factors (we reviewed some of them in <a href="https://doi.org/10.1111/ecog.07225">Winter et al.&nbsp;2024</a>). Availability dependence is also known as the functional response in habitat selection (<a href="https://doi.org/10.1890/0012-9658(1998)079%5B1435:FRIHUA%5D2.0.CO;2">Mysterud and Ims 1998</a>, <a href="https://doi.org/10.1890/10-0751.1">Matthiopoulos et al.&nbsp;2011</a>). Other factors on which habitat selection behaviors depend include: <a href="../pubs/smith_etal_risk-taking.html">age</a>, physiological state, perceived risk, and seasonality (see <a href="https://doi.org/10.1111/j.1365-2656.2009.01613.x">McLoughlin et al.&nbsp;2010</a> and <a href="https://doi.org/10.1002/eap.2470">Northrup et al.&nbsp;2021</a>)</p>
+</section>
+</section>
+</section>
+<section id="are-there-solutions" class="level2">
+<h2 class="anchored" data-anchor-id="are-there-solutions">Are there solutions?</h2>
+<p>Okay, okay, habitat selection is hard! So what are we going to do about it?</p>
+<p>The fact is, all over the world, researchers and agencies are putting GPS tags (or other trackers) on animals. I imagine many of the agencies deploying tags are planning to get a graduate student to work on the data. To set those students up for success, I think we need a few things:</p>
+<ul>
+<li>Better undergraduate training in the hard things.</li>
+<li>More mentors with expertise in movement and habitat selection.</li>
+<li>More resources online for those who are new.</li>
+</ul>
+<section id="undergraduate-training" class="level3">
+<h3 class="anchored" data-anchor-id="undergraduate-training">Undergraduate Training</h3>
+<p>Better undergraduate training in <em>the hard things</em> (from above) will produce technicians and graduate students better equipped to hit the ground running. As a field, we’ve already started moving in this direction in many undergraduate programs.</p>
+<section id="gis-geographic-information-systems" class="level4">
+<h4 class="anchored" data-anchor-id="gis-geographic-information-systems">GIS (geographic information systems)</h4>
+<p>This is much more common than it was 20 years ago. Many professors and academic advisors recommend that wildlife and natural resources students take GIS classes. Not only is this a useful and marketable skill in our field, but it transfers well to other careers. For example, many government agencies – from small municipalities to nations – hire students into good careers for their GIS skills.</p>
+</section>
+<section id="data-managementcomputing-1" class="level4">
+<h4 class="anchored" data-anchor-id="data-managementcomputing-1">Data management/computing</h4>
+<p>My nephew was born 18 years ago. When he was very little, I would watch him interacting with touchscreens and computers, and I thought, “Wow, his generation is going to be natively tech savvy.” <em>I was so wrong.</em> As smartphones and tablets have replaced computers as the main way we access the internet, user-friendly apps have replaced programming. <em>Everything</em> comes with default settings, and plug-and-play has become automatic.</p>
+<p>Maybe it was the same way with cars? Before the Ford Model T, I’m guessing most car owners had to know how every part worked to get the thing rolling. Today, many drivers probably don’t know the car has gears. As the technology became a ubiquitous part of life, it became user-friendly.</p>
+<p>But we still have mechanics and gearheads that really know how cars work. We need them. And when we hire field technicians to work on wildlife in remote places, we value people that know how to jump a battery and change a tire. I think we also need that level of knowledge about computing. Not everyone needs to know the difference between a hard drive and RAM, but wildlife ecologists do. Even field technicians and agency biologists need to manage data, create visualizations (including maps), and write reports. A better-than-average set of computing skills goes a long way in our field (even if generative AI is rapidly getting better at this).</p>
+</section>
+<section id="programming-1" class="level4">
+<h4 class="anchored" data-anchor-id="programming-1">Programming</h4>
+<p>We need to teach programming, per se (even if generative AI is rapidly getting better at this). Again, much of our field has already recognized this, and it’s now commonplace for undergraduates to have more exposure to R. But we need to do a better job of separating the programming from the statistics. I don’t believe AI will replace this, but I do believe students will need to learn to work with AI to write code.</p>
+</section>
+<section id="statistics-1" class="level4">
+<h4 class="anchored" data-anchor-id="statistics-1">Statistics</h4>
+<p>I’ve noticed something remarkable over the years of reviewing basic statistics with students. When they’re trying to understand linear regression, if you ask them what the equation of a line is, they can get very confused. If you prompt them to remember Algebra I, they can immediately tell you:</p>
+<p><span class="math display">\[y = mx + b\]</span></p>
+<p>I’ve tried it with entire classes of students – even undergraduates. Prompt them to remember algebra, and you’ll get an immediate chorus. They all know it. They can even tell you that <span class="math inline">\(m\)</span> is the slope and <span class="math inline">\(b\)</span> is the y-intercept.</p>
+<p>Algebra has been <a href="https://en.wikipedia.org/wiki/Timeline_of_algebra">around for 4000 years</a>, and it has had that name <a href="https://en.wikipedia.org/wiki/History_of_algebra">for around 1200 years</a>.</p>
+<p>The field of statistics is <a href="https://en.wikipedia.org/wiki/History_of_statistics">maybe 300-years-old</a>, but the modern frequentist statistics we teach to undergrads is barely 100-years-old.</p>
+<p>We’re good at teaching algebra. We’re bad at teaching statistics. We need to get better (see, e.g., <a href="https://doi.org/10.1111/2041-210x.70405">Kay et al.&nbsp;2026</a>, <a href="https://doi.org/10.1002/ece3.6607">Acevedo 2020</a>, <a href="https://doi.org/10.1890/080209">Ellison and Dennis 2010</a>, <a href="https://doi.org/10.1890/04-0645">Hobbs and Hillborn 2006</a>).</p>
+</section>
+<section id="mathematics-1" class="level4">
+<h4 class="anchored" data-anchor-id="mathematics-1">Mathematics</h4>
+<p>Many wildlife and natural resources undergraduates are math-averse. In my experience, some percentage of students in a class will immediately check out if you put an equation on a slide – even worse if the parameters include Greek letters. Much has been written about math and stats anxiety in new graduate students (e.g., <a href="https://doi.org/10.1093/biosci/biad015">Cuddington et al.&nbsp;2023</a>).</p>
+<p>As a result, many introductory courses avoid math altogether. I don’t entirely disagree with this, but I think we can do a better job easing students into quantitative literacy.</p>
+<p>I have found that if you are compassionate, acknowledge students’ existing anxiety, and tell them <em>why</em> math will be useful for them, they will come along. Just simply getting new ecology students comfortable with equations for exponential and logistic growth can help reduce their anxiety about mathematical models.</p>
+</section>
+<section id="ecology-1" class="level4">
+<h4 class="anchored" data-anchor-id="ecology-1">Ecology</h4>
+<p>Speaking of mathematical models, I think our students need to understand that ecology – like other sciences – develops by confronting theory with data. We use theory (often formulated mathematically) to examine the logical consequences of our first-principles explanations. Then we compare those predictions with data. This is the heart of the hypothetico-deductive method.</p>
+<p>Students also need to keep the big picture in mind. Ecology is not primarily concerned with the behaviors of individuals. Yet movement ecology and habitat selection follow on from the traditions of behavioral ecology. We seek to understand how these individual behaviors <em>scale up</em> to affect populations, communities, and ecosystems. Students with an eye on the big picture will understand why context dependence is important, and why hand-waving that context depedence is hard won’t move us forward.</p>
+</section>
+</section>
+<section id="more-mentors" class="level3">
+<h3 class="anchored" data-anchor-id="more-mentors">More Mentors</h3>
+<p>When we have quantitatively inclined graduate students, we need to connect them with the resources to develop this expertise and share it with others. Similarly, when we have graduate students with interests in teaching, we need to help connect them to these quantitative methods to share with the next generation.</p>
+<p>There are more of us all the time, but the demand is still greater than the supply.</p>
+</section>
+<section id="online-resources" class="level3">
+<h3 class="anchored" data-anchor-id="online-resources">Online Resources</h3>
+<p>And because the demand is greater than the supply, we need resources for self-directed learners. Some great resources have emerged in the last few years, particularly in the peer-reviewed literature (e.g., <a href="https://doi.org/10.1111/1365-2656.13441">Fieberg et al.&nbsp;2021</a>, <a href="https://doi.org/10.1002/eap.2470">Northrup et al.&nbsp;2021</a>), but also online (e.g., <a href="https://doi.org/10.24926/2020.081320">Matthiopoulos, Fieberg, and Aarts 2023</a>).</p>
+<p>And that’s what I’m trying to do here. I have many resources for one-on-one meetings, for peer reviews of manuscripts, for a single email thread, or for a small group. My hope is that I can use this space to make some of that material accessible to everyone.</p>
+<p>So keep an eye on this space. If you have requests or ideas, <a href="mailto:brianjs@uidaho.edu">let me know</a>. I’m still just one person, so I can’t promise I’ll get to them all. But if you’d like to contribute, let me know that, too!</p>
+<p><em>And maybe one day soon, generative AI will be able to get an RSF right.</em></p>
+<center>
+<img src="..\img/clever_girl.gif" class="img-fluid" alt="“Clever girl” GIF from Jurassic Park"><br>
+
+</center>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<a href="https://bsmity13.github.io/">Brian J. Smith</a> ©
+<script>document.write(new Date().getFullYear())</script>
+</div>   
+    <div class="nav-footer-center">
+<p>A <a href="https://quarto.org/docs/websites">Quarto Website</a> designed by Brian J. Smith (<a href="../credits.html">credits</a>)</p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/bsmity13.github.io" target="_blank">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

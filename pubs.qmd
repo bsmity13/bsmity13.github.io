@@ -1,0 +1,36 @@
+---
+title: "Publications"
+listing: 
+  id: pub-highlights
+  contents: 
+    - "pubs/*.qmd"
+  type: grid
+  max-items: 9
+  page-size: 3
+  max-description-length: 75
+  sort: 
+    - "date desc"
+    - "title asc"
+---
+
+View my publications on [{{< fa brands google-scholar >}} Google Scholar](https://scholar.google.com/citations?user=iAOd_CwAAAAJ&hl=en)
+
+## Publication Highlights
+
+:::{#pub-highlights}
+:::
+
+## Full Publication List
+
+```{r}
+#| echo: false
+#| output: asis
+
+# Read CV data
+load("../Smith CV/SmithCV.RData") 
+
+for (i in nrow(pubs):1){
+  pub <- pubs[which(pubs$order==i),]
+  cat(format.pub(pub), sep="")
+}
+```

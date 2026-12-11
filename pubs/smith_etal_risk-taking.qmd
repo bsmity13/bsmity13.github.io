@@ -1,0 +1,31 @@
+---
+title: "Elk Risk Taking with Age" 
+image: "/img/risk_taking_sm.jpg"
+author: "Brian J. Smith"
+description: "Smith et al. **in revision**. *Ecology Letters*."
+date: "2026-11-01"
+categories: [pubs] 
+default-image-extension: ""
+---
+
+![Fig. 4E, showing that daily mean risk taking with wolves decreases with elk age.]({{< meta image >}}){width=80% fig-align="center"}
+
+"Prey age modifies risk-taking behavior in a multi-predator environment."
+
+**in revision** at *Ecology Letters*
+
+[Pre-print Page](https://doi.org/10.64898/2026.07.21.739907){.btn .btn-outline-primary .btn-lg}
+
+## Quick Summary
+
+As prey age past their prime, their vulnerability to predation often changes. This should be expected to change the cost-benefit calculation of the food-safety tradeoff. We fit step selection functions (SSFs) to quantify complex habitat selection behavior by elk. In a second stage, we estimated risk-taking from these fitted models. Elk decrease their risk-taking with wolves, but not with cougars, as expected based on the predators' different hunting modes.
+
+## Abstract
+
+Many species of animals undergo senescence, impacting predator-prey relationships, yet how senescing prey adjust their risk-taking behavior is poorly understood. We used integrated step selection analysis to quantify risk-taking from empirical data. A graphical framework of age-dependent adaptive risk-taking predicted – and our empirical analysis found – a reduction in female elk (*Cervus canadensis*) risk-taking with age toward wolves (*Canis lupus*) but not cougars (*Puma concolor*), underscoring the role of predator hunting mode in ecological dynamics. We estimated average risk-taking toward wolves would be 42% lower in a population with median age 10 versus 4 years, highlighting how a prey population’s age structure likely impacts risk-induced trait responses and the potential emergence of predation-risk effects. Our findings suggest that altered risk-taking may be an adaptive behavioral shift rather than a passive consequence of physical decline. Such adaptive changes to risk-taking may represent an underappreciated link between individual behavior and community-level coexistence.
+
+## Code and Data
+
+Code this manuscript is available on [GitHub](https://github.com/bsmity13/elk_RT), archived via Zenodo ([DOI: 10.5281/zenodo.21403405](https://doi.org/10.5281/zenodo.21403405)).
+
+Data are available separately through Zenodo  ([DOI: 10.5281/zenodo.21402472](https://doi.org/10.5281/zenodo.21402472)).

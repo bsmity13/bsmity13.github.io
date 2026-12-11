@@ -1,0 +1,14 @@
+---
+title: "New Website Live!" 
+image: "/img/website.jpg"
+author: "Brian J. Smith"
+description: "I have a new professional website, written in Quarto."
+date: "2026-12-08"
+categories: [news] 
+---
+
+**Hello world!**
+
+This is my new website, written in Quarto with RStudio. For more information, see the [credits page](/credits.qmd). Some of it is still a work-in-progress.
+
+This reformat has been a long time coming, and it will hopefully facilitate me posting some of my more useful resources as [blog](/blog.qmd) posts. Stay tuned!

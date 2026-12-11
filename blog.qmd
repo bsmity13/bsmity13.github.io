@@ -1,0 +1,38 @@
+---
+title: "Blog Posts"
+listing: 
+  id: blog-posts
+  contents: 
+    - "blog/*.qmd"
+  type: default
+  sort: 
+    - "date desc"
+    - "title asc"
+---
+
+## Blog Posts
+
+:::{#blog-posts}
+:::
+
+## From the archives
+
+*Older materials I've worked on that are available elsewhere.*
+
+- [Negative Binomial GLM Pseudo-R^2^](https://bsmity13.github.io/negbin_R2/)
+  - 2022-10-09
+  - Shows that pseudo-R^2^ values for negative binomial GLMs should be much lower than for a Poisson GLM, precisely because the reason to choose a negative binomial model is to accommodate overdispersion.
+  
+- [Interactions as Functions](https://bsmity13.github.io/intxn_fun/)
+  - 2022-05-06
+  - Shows the algebra for factoring interaction terms in a linear model.
+  - Some parts of this post were never finished, but *I explain this so often that it's high on my list to revisit.*
+  
+- [Trig Review for Animal Movement](https://bsmity13.github.io/trig_review/)
+  - 2021-03-30
+  - A quick review of trigonometry from the perspective of animal movement data.
+  - *This is high on my list of posts to revisit, since many students have additional trig questions when working on movement data.*
+
+- [A General Method to Calculate log-RSS](https://bsmity13.github.io/log_rss/)
+  - 2020-02-11
+  - Shows how to use the generic R function `predict()` to calculate log-RSS for any class of model. It covers the seven specific cases presented by [Avgar et al. (2017)](https://doi.org/10.1002/ece3.3122).

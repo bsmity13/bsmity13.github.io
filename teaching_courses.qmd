@@ -1,0 +1,49 @@
+---
+title: "Teaching: Curricular Courses"
+---
+
+## Current Teaching
+
+I am currently a lecturer at the University of Idaho and at Washington State University.
+
+### Current Curricular Courses
+
+#### University of Idaho
+
+- [WLF 2200: Principles of Ecology](teaching/wlf2200.qmd)
+- [NR 3210/3220: Field Ecology](teaching/nr3210.qmd) ([Semester in the Wild](https://www.uidaho.edu/natural-resources/student-success/semester-in-the-wild))
+- [BCB 3700: Communication and Management of Scientific Data](teaching/wlf3700.qmd)
+- [BCB 4200/5200: Foundations of Data Visualization](teaching/bcb5200.qmd)
+
+#### Washington State University
+
+- [SOE 441: Population Ecology](teaching/soe441.qmd)
+
+## Past Teaching
+
+### Past Curricular Courses
+
+I have taught these courses in the past.
+
+#### University of Idaho
+
+- [WLF 5450: Wildlife Habitat Ecology](teaching/wlf5450.qmd) (Spring 2026)
+
+#### Washington State University
+
+- [SOE 446: Wildlife Habitat Ecology](teaching/soe446.qmd) (Spring 2026)
+
+#### Broward College 
+
+- [EVR 3400: Wildlife Ecology](teaching/evr3400.qmd) (Fall 2018)
+
+### Teaching Assistant
+
+I was lucky to have research assistantships for both my MS and PhD. But because I am passionate about teaching, I volunteered as a teaching assistant during both degrees.
+
+#### Utah State University
+- WILD 6900: Space-use Ecology (Spring 2020 & 2021)
+
+#### University of Florida
+
+- WIS 4945: Wildlife Techniques (Fall 2014)

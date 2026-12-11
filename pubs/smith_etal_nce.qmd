@@ -1,0 +1,29 @@
+---
+title: "Elk NCE" 
+image: "/img/nce_sm.jpg"
+author: "Brian J. Smith"
+description: "Smith et al. **in prep**."
+date: "2026-12-08"
+categories: [pubs] 
+default-image-extension: ""
+---
+
+![Fig. 4.4B, showing the decrease in probability of parturition with increasing wolf avoidance (a nonconsumptive effect). Total exposure to wolf risk (colors) mediates the relationship.]({{< meta image >}}){width=80% fig-align="center"}
+
+"Weak non-consumptive effects of predators on prey reproductive rate in a free-living system"
+
+**in prep**, but see Chapter IV of my dissertation.
+
+[My Dissertation](https://digitalcommons.usu.edu/etd2023/189/){.btn .btn-outline-primary .btn-lg}
+
+## Quick Summary
+
+Nonconsumptive effects (NCEs) occur when prey exhibit a costly response to predation risk that is significant enough that it affects prey survival, reproduction, or population growth rates. While there is a body of theoretical and experimental work showing that NCEs can drive system dynamics, little evidence shows this in free-living systems. Using integrated step selection analysis (iSSA), I quantified individual elk risk avoidance and linked it to an individual fitness outcome: parturition rate. I showed that an NCE likely occurs in this system, but that it was weak, suggesting it has not been a main driver of elk population dynamics in the last few decades.
+
+## Abstract
+
+Predators affect prey by either killing and eating them (the consumptive effect) or by costly risk-induced trait responses (RITRs) that ultimately reduce prey vital rates and/or abundances (the nonconsumptive effect, NCE). Theory and experiments suggest NCEs may be strong drivers of system dynamics, but little evidence exists showing this in unmanipulated systems. I mechanistically quantified a potential NCE of predators (wolves and cougars) on their prey (elk) in a free-living system, while controlling for hypothesized alternative drivers. I used a novel approach to measure risk avoidance in elk using integrated step selection analysis. I found that risk avoidance with respect to wolves and cougars both lowered parturition rates in elk, a rare demonstration of an NCE in a natural system. However, the effect was weak: with respect to wolves, an individual with a one standard deviation increase in the RITR over the mean was only expected to experience an 8.5% decrease in probability of parturition (79.3% to 70.8%). This effect alone is unlikely to have had a large effect on elk population dynamics in this system. My work on NCEs in this system addresses the challenge of assigning causality from unmanipulated field patterns, an important step that ecologists have traditionally considered critical for establishing the broad ecological relevance of a process. My work also contributes to our understanding of predator-prey dynamics in this system, suggesting that while an NCE is likely to exist, it is unlikely to be a strong driver of prey population dynamics. 
+
+## Code and Data
+
+Code and data will be published with the manuscript (currently in preparation).

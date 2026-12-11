@@ -1,0 +1,17 @@
+{
+  "listingMap": {
+    "blog.qmd": [
+      "blog/*.qmd"
+    ],
+    "index.qmd": [
+      "news/*.qmd",
+      "blog/*.qmd"
+    ],
+    "news.qmd": [
+      "news/*.qmd"
+    ],
+    "pubs.qmd": [
+      "pubs/*.qmd"
+    ]
+  }
+}

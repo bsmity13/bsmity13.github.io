@@ -1,0 +1,34 @@
+---
+title: "Teaching"
+---
+
+## Current Teaching
+
+I am currently a lecturer at the University of Idaho and at Washington State University.
+
+### Current Curricular Courses
+
+#### University of Idaho
+
+- [WLF 2200: Principles of Ecology](teaching/wlf2200.qmd)
+- [NR 3210/3220: Field Ecology](teaching/nr3210.qmd) ([Semester in the Wild](https://www.uidaho.edu/natural-resources/student-success/semester-in-the-wild))
+- [BCB 4200/5200: Foundations of Data Visualization](teaching/bcb5200.qmd)
+
+#### Washington State University
+
+- [SOE 441: Population Ecology](teaching/soe441.qmd)
+
+## Past Teaching
+
+### Past Curricular Courses
+
+I have taught these courses in the past.
+
+- [SOE 446: Wildlife Habitat Ecology](teaching/soe446.qmd) (Washington State University; Spring 2026)
+- WLF 5450: Wildlife Habitat Ecology (University of Idaho; Spring 2026)
+- WILD 6900: Space-use Ecology (Utah State University; Spring 2020 & 2021)
+- EVR 3400: Wildlife Ecology (Broward College; Fall 2018)
+
+## Workshops
+
+I teach workshops regularly with my colleague Johannes Signer through Physalia Courses.

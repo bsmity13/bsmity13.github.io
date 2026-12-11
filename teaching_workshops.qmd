@@ -1,0 +1,105 @@
+---
+title: "Teaching: Workshops"
+---
+
+## Workshops
+
+### Physalia Courses
+
+I have been teaching graduate-level workshops in movement ecology with my colleague [Johannes Signer](https://www.uni-goettingen.de/en/524673.html) through [Physalia Courses](https://www.physalia-courses.org/) since 2022. They started as 5-day workshops, but the latest iterations have been broken into two parts and total 7 days.
+
+**Physalia Courses Workshop history:**
+
+- 2027 workshops scheduled! 
+  - Details [here](news/2026-11-05.qmd) if you are interested!
+  - Part 2: May 10-13, 2026
+  - Part 1: March 1-3, 2026
+- 2026
+  - Part 2: April 20-23, 2026
+  - Part 1: February 16-18, 2026
+- 2025
+  - March 24-28, 2025
+- 2024
+  - January 22-26, 2024
+- 2023
+  - March 13-17, 2024
+- 2022 
+  - January 24-28, 2022
+
+
+### Invited Workshops
+
+#### *GAM & SSF Workshop*
+**Montana State University**  
+Bozeman, MT
+February 11-13, 2026
+
+I was invited by the [Ecology Graduate Student Association (EGSA)](https://montanastate.campuslabs.com/engage/organization/egsa) to give a [seminar and a two-day workshop](https://www.montana.edu/calendar/events/56921) on generalized additive models (GAMs) and step selection functions (SSFs). The goal was to make the workshop useful for as many graduate students as possible, so I did not focus exclusively on animal movement modeling. 
+
+The first day built up from basic linear regression to GAMs, trying to present an intuitive review of regression modeling at the graduate level.
+
+The second day covered the fundamentals of habitat selection, movement models, and then put them together with step selection functions. Finally, I demoed how to use GAMs to fit non-linear SSFs.
+
+All the [workshop materials are available on my GitHub](https://github.com/bsmity13/MSU_GAM_SSF).
+
+#### *Step Selection Functions*
+**University of Idaho**  
+Moscow, ID
+April 29, 2024
+
+I was asked to teach a one-day graduate workshop on step selection functions for students at the University of Idaho and Washington State University.
+
+#### *Data Cleaning*
+**Utah State University**
+March 24, 2023
+
+I developed a short workshop on cleaning GPS data in R using `amt` that I've taught in several places since and shared with colleagues.
+
+All the [workshop materials are available on my GitHub](https://github.com/bsmity13/data_cleaning).
+
+#### *Analysis of Animal Movement Data in R*
+**University of Potsdam**
+via Zoom
+November 14-18, 2022
+
+The [BioMove Research Training Group](https://bio-move.org/) at the University of Potsdam asked Johannes and me to adapt our Physalia Courses material for their graduate program.
+
+#### *Spatial Covariates Workshop*
+**Utah State University**
+February 22, 2021
+
+A one-day workshop on obtaining spatial covariates programmatically, using tools like R, the system shell, and GDAL. Example data downloads included snow-water equivalent (SWE), elevation, and data from the Rangeland Analysis Platform.
+
+All the [workshop materials are available on my GitHub](https://bsmity13.github.io/spatial_covars/).
+
+This workshop eventually prompted me to write the R package [`snowdl`](https://github.com/bsmity13/snowdl)
+
+
+### Conference Workshops
+
+- *Habitat Selection Analyses in R*
+  - **Idaho Chapter of The Wildlife Society**
+  - Instructors: **Brian J. Smith**, W. Field, and N. Rice
+  - March 18, 2025
+  - Moscow, ID
+
+- *Advances in Quantifying Space-use and Habitat-selection of Animals*
+  - **International Statistical Ecology Conference**
+  - Instructors: J. Fieberg, J. Signer, **Brian J. Smith**, & S. Muff
+  - June 26, 2022
+  - Cape Town, South Africa
+
+- *Advances in Habitat-Selection Modeling: Models, Methods, and Software*
+  - **The Wildlife Society Annual Conference**  
+  - Instructors: J. Fieberg, J. Signer, **Brian J. Smith**, & T. Avgar  
+  - September 29, 2019  
+  - Reno, NV
+
+## Online Webinars
+
+- [*Integrated Step-Selection Analysis*](https://ecoforecast.org/workshops/statistical-methods-seminar-series/#iSSA)
+  - Instructors: **Brian J. Smith** and Tal Avgar
+  - March 7, 2022
+  - Organized by the Ecological Forecasting Initiative for their [Statistical Method Seminar Series](https://ecoforecast.org/workshops/statistical-methods-seminar-series/) (an excellent resource). 
+  - View a [recording of the presentation on YouTube](https://youtu.be/jiY9N-TNRjs).
+  - Slides and R code available on the [GitHub repo](https://github.com/eco4cast/Statistical-Methods-Seminar-Series/tree/main/avgar-smith_issa).
