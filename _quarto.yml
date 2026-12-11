@@ -54,6 +54,9 @@ format:
     
 filters: 
   - wrapped
+  
+repo-url: https://github.com/bsmity13/bsmity13.github.io
 
+site-url: "https://bsmity13.github.io/"
 
 
