@@ -1,9 +1,632 @@
 [
   {
+    "objectID": "teaching_workshops.html",
+    "href": "teaching_workshops.html",
+    "title": "Teaching: Workshops",
+    "section": "",
+    "text": "I have been teaching graduate-level workshops in movement ecology with my colleague Johannes Signer through Physalia Courses since 2022. They started as 5-day workshops, but the latest iterations have been broken into two parts and total 7 days.\nPhysalia Courses Workshop history:\n\n2027 workshops scheduled!\n\nDetails here if you are interested!\nPart 2: May 10-13, 2026\nPart 1: March 1-3, 2026\n\n2026\n\nPart 2: April 20-23, 2026\nPart 1: February 16-18, 2026\n\n2025\n\nMarch 24-28, 2025\n\n2024\n\nJanuary 22-26, 2024\n\n2023\n\nMarch 13-17, 2024\n\n2022\n\nJanuary 24-28, 2022\n\n\n\n\n\n\n\nMontana State University\nBozeman, MT February 11-13, 2026\nI was invited by the Ecology Graduate Student Association (EGSA) to give a seminar and a two-day workshop on generalized additive models (GAMs) and step selection functions (SSFs). The goal was to make the workshop useful for as many graduate students as possible, so I did not focus exclusively on animal movement modeling.\nThe first day built up from basic linear regression to GAMs, trying to present an intuitive review of regression modeling at the graduate level.\nThe second day covered the fundamentals of habitat selection, movement models, and then put them together with step selection functions. Finally, I demoed how to use GAMs to fit non-linear SSFs.\nAll the workshop materials are available on my GitHub.\n\n\n\nUniversity of Idaho\nMoscow, ID April 29, 2024\nI was asked to teach a one-day graduate workshop on step selection functions for students at the University of Idaho and Washington State University.\n\n\n\nUtah State University March 24, 2023\nI developed a short workshop on cleaning GPS data in R using amt that I’ve taught in several places since and shared with colleagues.\nAll the workshop materials are available on my GitHub.\n\n\n\nUniversity of Potsdam via Zoom November 14-18, 2022\nThe BioMove Research Training Group at the University of Potsdam asked Johannes and me to adapt our Physalia Courses material for their graduate program.\n\n\n\nUtah State University February 22, 2021\nA one-day workshop on obtaining spatial covariates programmatically, using tools like R, the system shell, and GDAL. Example data downloads included snow-water equivalent (SWE), elevation, and data from the Rangeland Analysis Platform.\nAll the workshop materials are available on my GitHub.\nThis workshop eventually prompted me to write the R package snowdl\n\n\n\n\n\nHabitat Selection Analyses in R\n\nIdaho Chapter of The Wildlife Society\nInstructors: Brian J. Smith, W. Field, and N. Rice\nMarch 18, 2025\nMoscow, ID\n\nAdvances in Quantifying Space-use and Habitat-selection of Animals\n\nInternational Statistical Ecology Conference\nInstructors: J. Fieberg, J. Signer, Brian J. Smith, & S. Muff\nJune 26, 2022\nCape Town, South Africa\n\nAdvances in Habitat-Selection Modeling: Models, Methods, and Software\n\nThe Wildlife Society Annual Conference\n\nInstructors: J. Fieberg, J. Signer, Brian J. Smith, & T. Avgar\n\nSeptember 29, 2019\n\nReno, NV"
+  },
+  {
+    "objectID": "teaching_workshops.html#workshops",
+    "href": "teaching_workshops.html#workshops",
+    "title": "Teaching: Workshops",
+    "section": "",
+    "text": "I have been teaching graduate-level workshops in movement ecology with my colleague Johannes Signer through Physalia Courses since 2022. They started as 5-day workshops, but the latest iterations have been broken into two parts and total 7 days.\nPhysalia Courses Workshop history:\n\n2027 workshops scheduled!\n\nDetails here if you are interested!\nPart 2: May 10-13, 2026\nPart 1: March 1-3, 2026\n\n2026\n\nPart 2: April 20-23, 2026\nPart 1: February 16-18, 2026\n\n2025\n\nMarch 24-28, 2025\n\n2024\n\nJanuary 22-26, 2024\n\n2023\n\nMarch 13-17, 2024\n\n2022\n\nJanuary 24-28, 2022\n\n\n\n\n\n\n\nMontana State University\nBozeman, MT February 11-13, 2026\nI was invited by the Ecology Graduate Student Association (EGSA) to give a seminar and a two-day workshop on generalized additive models (GAMs) and step selection functions (SSFs). The goal was to make the workshop useful for as many graduate students as possible, so I did not focus exclusively on animal movement modeling.\nThe first day built up from basic linear regression to GAMs, trying to present an intuitive review of regression modeling at the graduate level.\nThe second day covered the fundamentals of habitat selection, movement models, and then put them together with step selection functions. Finally, I demoed how to use GAMs to fit non-linear SSFs.\nAll the workshop materials are available on my GitHub.\n\n\n\nUniversity of Idaho\nMoscow, ID April 29, 2024\nI was asked to teach a one-day graduate workshop on step selection functions for students at the University of Idaho and Washington State University.\n\n\n\nUtah State University March 24, 2023\nI developed a short workshop on cleaning GPS data in R using amt that I’ve taught in several places since and shared with colleagues.\nAll the workshop materials are available on my GitHub.\n\n\n\nUniversity of Potsdam via Zoom November 14-18, 2022\nThe BioMove Research Training Group at the University of Potsdam asked Johannes and me to adapt our Physalia Courses material for their graduate program.\n\n\n\nUtah State University February 22, 2021\nA one-day workshop on obtaining spatial covariates programmatically, using tools like R, the system shell, and GDAL. Example data downloads included snow-water equivalent (SWE), elevation, and data from the Rangeland Analysis Platform.\nAll the workshop materials are available on my GitHub.\nThis workshop eventually prompted me to write the R package snowdl\n\n\n\n\n\nHabitat Selection Analyses in R\n\nIdaho Chapter of The Wildlife Society\nInstructors: Brian J. Smith, W. Field, and N. Rice\nMarch 18, 2025\nMoscow, ID\n\nAdvances in Quantifying Space-use and Habitat-selection of Animals\n\nInternational Statistical Ecology Conference\nInstructors: J. Fieberg, J. Signer, Brian J. Smith, & S. Muff\nJune 26, 2022\nCape Town, South Africa\n\nAdvances in Habitat-Selection Modeling: Models, Methods, and Software\n\nThe Wildlife Society Annual Conference\n\nInstructors: J. Fieberg, J. Signer, Brian J. Smith, & T. Avgar\n\nSeptember 29, 2019\n\nReno, NV"
+  },
+  {
+    "objectID": "teaching_workshops.html#online-webinars",
+    "href": "teaching_workshops.html#online-webinars",
+    "title": "Teaching: Workshops",
+    "section": "Online Webinars",
+    "text": "Online Webinars\n\nIntegrated Step-Selection Analysis\n\nInstructors: Brian J. Smith and Tal Avgar\nMarch 7, 2022\nOrganized by the Ecological Forecasting Initiative for their Statistical Method Seminar Series (an excellent resource).\nView a recording of the presentation on YouTube.\nSlides and R code available on the GitHub repo."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I am currently a lecturer at the University of Idaho and at Washington State University.\n\n\n\n\n\nWLF 2200: Principles of Ecology\nNR 3210/3220: Field Ecology (Semester in the Wild)\nBCB 4200/5200: Foundations of Data Visualization\n\n\n\n\n\nSOE 441: Population Ecology"
+  },
+  {
+    "objectID": "teaching.html#current-teaching",
+    "href": "teaching.html#current-teaching",
+    "title": "Teaching",
+    "section": "",
+    "text": "I am currently a lecturer at the University of Idaho and at Washington State University.\n\n\n\n\n\nWLF 2200: Principles of Ecology\nNR 3210/3220: Field Ecology (Semester in the Wild)\nBCB 4200/5200: Foundations of Data Visualization\n\n\n\n\n\nSOE 441: Population Ecology"
+  },
+  {
+    "objectID": "teaching.html#past-teaching",
+    "href": "teaching.html#past-teaching",
+    "title": "Teaching",
+    "section": "Past Teaching",
+    "text": "Past Teaching\n\nPast Curricular Courses\nI have taught these courses in the past.\n\nSOE 446: Wildlife Habitat Ecology (Washington State University; Spring 2026)\nWLF 5450: Wildlife Habitat Ecology (University of Idaho; Spring 2026)\nWILD 6900: Space-use Ecology (Utah State University; Spring 2020 & 2021)\nEVR 3400: Wildlife Ecology (Broward College; Fall 2018)"
+  },
+  {
+    "objectID": "teaching.html#workshops",
+    "href": "teaching.html#workshops",
+    "title": "Teaching",
+    "section": "Workshops",
+    "text": "Workshops\nI teach workshops regularly with my colleague Johannes Signer through Physalia Courses."
+  },
+  {
+    "objectID": "teaching/wlf3700.html",
+    "href": "teaching/wlf3700.html",
+    "title": "WLF 3700: Communication and Management of Scientific Data",
+    "section": "",
+    "text": "I will teach WLF 3700: Communication and Management of Scientific Data at the University of Idaho in Spring 2027."
+  },
+  {
+    "objectID": "teaching/wlf3700.html#teaching-history",
+    "href": "teaching/wlf3700.html#teaching-history",
+    "title": "WLF 3700: Communication and Management of Scientific Data",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nSpring 2027"
+  },
+  {
+    "objectID": "teaching/wlf3700.html#description",
+    "href": "teaching/wlf3700.html#description",
+    "title": "WLF 3700: Communication and Management of Scientific Data",
+    "section": "Description",
+    "text": "Description\nDescription coming."
+  },
+  {
+    "objectID": "teaching/soe446.html",
+    "href": "teaching/soe446.html",
+    "title": "SOE 446: Wildlife Habitat Ecology",
+    "section": "",
+    "text": "I taught SOE 446: Wildlife Habitat Ecology at Washington State University in Spring 2026."
+  },
+  {
+    "objectID": "teaching/soe446.html#teaching-history",
+    "href": "teaching/soe446.html#teaching-history",
+    "title": "SOE 446: Wildlife Habitat Ecology",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nSpring 2026"
+  },
+  {
+    "objectID": "teaching/soe446.html#course-description",
+    "href": "teaching/soe446.html#course-description",
+    "title": "SOE 446: Wildlife Habitat Ecology",
+    "section": "Course Description",
+    "text": "Course Description\nThe ecology of how wildlife use, respond to, and affect resources in their environment."
+  },
+  {
+    "objectID": "teaching/soe446.html#objectives",
+    "href": "teaching/soe446.html#objectives",
+    "title": "SOE 446: Wildlife Habitat Ecology",
+    "section": "Objectives",
+    "text": "Objectives\n\nUnderstand the theoretical foundations of why habitat use and selection matter for wildlife conservation and management.\nUnderstand the common analytical tools that wildlife ecologists use to quantify species-habitat associations and develop practical proficiency in analyzing species-habitat associations using the R statistical programming language and geographic information systems (GIS).\nDevelop proficiency in reporting findings in habitat ecology in written form.\nDevelop proficiency in reporting findings in habitat ecology in oral presentation form.\nLearn about how agencies manage habitat to support wildlife populations."
+  },
+  {
+    "objectID": "teaching/nr3210.html",
+    "href": "teaching/nr3210.html",
+    "title": "NR 3210/3220: Field Ecology",
+    "section": "",
+    "text": "I have been teaching NR 3210/3220: Field Ecology at the University of Idaho since 2025. This course is part of Semester in the Wild.\nI co-teach this class with Dr. Brian Kennedy."
+  },
+  {
+    "objectID": "teaching/nr3210.html#teaching-history",
+    "href": "teaching/nr3210.html#teaching-history",
+    "title": "NR 3210/3220: Field Ecology",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nFall 2025\nFall 2026"
+  },
+  {
+    "objectID": "teaching/nr3210.html#course-description",
+    "href": "teaching/nr3210.html#course-description",
+    "title": "NR 3210/3220: Field Ecology",
+    "section": "Course Description",
+    "text": "Course Description\nThis course offers a wilderness or wildlands perspective of ecological structure and function. It is a 5-credit course which attempts to teach introductory ecology at an advanced level with intensive hands-on experiences. As such, it can satisfy intro level requirements but also challenge you to think about ecology at more intensive levels (if you have already taken an intro course). We will study the physical controls on ecosystems, communities and populations and the ecological processes at work to shape the adaptations, behaviors and life histories of organisms. One focus will be on watersheds and how ecological processes in rivers and riparian systems can serve as examples of linked biotic and abiotic systems – the ecology responding the physical stage upon which interactions play out. Another focus will include forested ecosystem processes. Most lessons will include a hike and activity accompanied by a short lecture in order for you to experience direct engagement with the concepts covered in the course."
+  },
+  {
+    "objectID": "teaching/nr3210.html#objectives",
+    "href": "teaching/nr3210.html#objectives",
+    "title": "NR 3210/3220: Field Ecology",
+    "section": "Objectives",
+    "text": "Objectives\n\nUnderstand ecology as a science that proceeds by confronting theory with data\nThink about ecosystems as dynamic systems composed of interacting populations & communities\nUnderstand how organisms and ecological processes respond to change\nLearn data collection and analysis methods\nImprove your scientific observation and writing skills\nFind your own personal value within Wilderness ecosystems and their watersheds"
+  },
+  {
+    "objectID": "teaching/bcb5200.html",
+    "href": "teaching/bcb5200.html",
+    "title": "BCB 4200/5200: Foundations of Data Visualization",
+    "section": "",
+    "text": "I have been teaching BCB 4200/5200: Foundations of Data Visualization at the University of Idaho since 2026.\nYou can visit the course website for more details: BCB 5200."
+  },
+  {
+    "objectID": "teaching/bcb5200.html#teaching-history",
+    "href": "teaching/bcb5200.html#teaching-history",
+    "title": "BCB 4200/5200: Foundations of Data Visualization",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nSpring 2026\nSpring 2027"
+  },
+  {
+    "objectID": "teaching/bcb5200.html#description",
+    "href": "teaching/bcb5200.html#description",
+    "title": "BCB 4200/5200: Foundations of Data Visualization",
+    "section": "Description",
+    "text": "Description\nThis class will help students establish a core understanding of data visualization. We will consider how data type (including tabular, network, and spatial data) interacts with visualization task to guide design choices. Diverse types of visual encodings and how they relate to human perception will be presented, along with practical exercises using the R programming language. Upon completion of the course, students will understand WHY particular visualization approaches are effective for a given data set and HOW to implement those visualizations using R. The course is designed to be “discipline agnostic” – each student is encouraged to use data sets that they deem important/interesting. The goal is to have students learn how to develop visualizations that are relevant to their own disciplinary interests."
+  },
+  {
+    "objectID": "teaching/bcb5200.html#objectives",
+    "href": "teaching/bcb5200.html#objectives",
+    "title": "BCB 4200/5200: Foundations of Data Visualization",
+    "section": "Objectives",
+    "text": "Objectives\n\nDescribe and manipulate tabular, network, and spatial data; transform these data into a form suitable for visualization.\nAnalyze data visualization design choices related to marks and channels, spatial arrangement, and components of color.\nDesign new data visualizations with appropriate use of visual channels for tabular, network, and spatial data with quantitative and categorical attributes.\nImplement their data visualization designs using existing tools in R (or other toolkits preferred by the student).\nExplain whether a visual encoding is perceptually appropriate for a specific combination of task and data.\nDemonstrate their skills with at least two novel visualizations suitable for inclusion in an online Data Science Portfolio."
+  },
+  {
+    "objectID": "research_everglades.html",
+    "href": "research_everglades.html",
+    "title": "Everglades Reptiles",
+    "section": "",
+    "text": "From late 2010 until mid-2019, I was based in South Florida, where I worked in various capacities on large reptiles in the Everglades, especially the invasive Burmese python.\nI started as a technician for Frank Mazzotti, the University of Florida’s Croc Docs. Then I worked as a contractor for USGS with Dr. Kristen Hart. I did my Master’s research on Burmese pythons at UF with Dr. Christina Romagosa from 2014 – 2016. I finished my time as a Scientist III, again contracted to USGS, where my responsibilities were mostly data analysis, data management, and authoring scientific papers.\nIn addition to Burmese pythons, I worked with invasive Argentine Black and White Tegus and with native Everglades snakes, crocodilians, sea turtles, and diamondback terrapins."
+  },
+  {
+    "objectID": "research_everglades.html#burmese-pythons",
+    "href": "research_everglades.html#burmese-pythons",
+    "title": "Everglades Reptiles",
+    "section": "Burmese Pythons",
+    "text": "Burmese Pythons\nBurmese pythons have likely been established in the Everglades since at least the mid-1980s, and they have been widely recognized as a problem since around 2000. I began working as a research technician on the problem at the end of 2010, and I became extensively involved in science and management for the species.\n\n\n\n\nBurmese Python Spatial Ecology\nI worked extensively on Burmese python spatial ecology. I led the publications documenting the largest breeding aggregation of Burmese pythons (Smith et al. 2015) and detailing the “scout snake” technique as a potential control tool (Smith et al. 2016). We used tracking information to describe the basic space-use ecology of pythons in Everglades National Park (Hart et al. 2015) and in southwest Florida (Bartoszek et al. 2021). We found that Burmese pythons have a remarkable ability to navigate (Pittman et al. 2014).\n\n\n\n\n\n\n\n\nUsing the “scout snake” technique, we captured an adult female that at the time set the record for length, mass, and clutch size.\n\n\n\n\n\n\n\n\n\n\nMy master’s thesis also focused on Burmese python spatial ecology. I had two main objectives:\nFirst, I wanted to evaluate the use of GPS technology to study large snakes.\nGPS technology has proven extremely useful in studying other taxa, but GPS often relies on having a clear view of the sky. Miniature tags, implanted under a python’s skin, might not perform well when pythons select for dense vegetation cover (Smith et al. 2018).\nSecond, I wanted to understand how python resource use changed across the vast landscape of southern Florida.\nPythons have had extreme impacts in the Greater Everglades Ecosystem, most notably by devastating mesomammal populations. Previous work has looked at python gut contents, but I wanted to get a complementary picture of how pythons consume resources, so I turned to stable isotope analysis, in collaboration with Dr. Amanda Demopoulos. I worked on spatial patterns in stable isotope signatures across the landscape.\n\n\n\n\nBurmese Python eDNA\n\n\n\n\n\nA Burmese python submerged in the marsh.\n\n\n\nI also worked on developing eDNA for detection of large constrictors in the Everglades in collaboration with Dr. Margaret Hunter and others.\nWe showed that eDNA could vastly improve our ability to detect python occupancy in natural systems (Hunter et al. 2015). We later showed that eDNA could detect the advancing python population in new management areas where they had not been previously detected via other methods (Hunter et al. 2019).\n\n\n\nPython Science Synthesis\nIn 2018, the USGS Greater Everglades Priority Ecosystem Sciences Program funded an effort to synthesize current python research and identify key future gaps. Dr. Bryan Falk and I were asked to lead the effort initially, which we kicked off with a workshop with over 30 experts from around the country.\nDr. Jacquelyn Guzy led the effort to write the final manuscript summarizing our community consensus on the state of python science (Guzy et al. 2023). The manuscript was meant to be accessible to a general audience interested in science on invasive Burmese pythons, and it remains the best single source for anyone interested in the problem.\n\n\nOther Python Projects\nI worked on handfuls of other projects related to Burmese pythons. For example, we showed cytonuclear discordance in wild Burmese pythons, possibly suggesting hybridization with Indian pythons either in the pet trade or in the Everglades (Hunter et al. 2018). I worked on piloting accelerometers for understanding fine-scale behaviors in Burmese pythons (Whitney et al. 2021).\nI remain interested in Burmese python ecology and management."
+  },
+  {
+    "objectID": "research_everglades.html#structured-decision-making",
+    "href": "research_everglades.html#structured-decision-making",
+    "title": "Everglades Reptiles",
+    "section": "Structured Decision Making",
+    "text": "Structured Decision Making\nDuring my master’s degree at the University of Florida, I took a graduate course on structured decision making (SDM) and became immediately interested in applying SDM to support management. Thanks to my advisor, I became involved with the quantitative support team for a week-long SDM workshop on invasive Argentine Black and White Tegus, a large, invasive lizard in the Greater Everglades (and beyond). The decision makers needed quantitative support for in two key areas: projecting population dynamics and optimizing the spatial locations for control.\nTo understand tegu population dynamics, we developed an age-structured population model. Unfortunately, we had very little information on tegu vital rates in South Florida, although some work has been done on similar species elsewhere. We turned to a formal expert elicitation process to get estimates of vital rates, while incorporating uncertainty. Despite a huge amount of uncertainty, we were able to demonstrate that an optimal (Pareto efficient) control strategy could be found, and we further quantified the value of information for improving management efficacy and cost efficiency (Johnson et al. 2017).\nLive-trapping is an effective tool for removing tegus, but deciding where to allocate trapping effort is likely key to successful management for this species. To address the spatial configuration of removals, we framed this as a linear programming optimization problem. We coupled a reaction-diffusion model with our uncertain vital rates from expert elicitation to incorporate uncertainty into the decision (Bonneau et al. 2017).\nWorking on these interesting problems was a formative experience for me as a quantitative ecologist, and I remain interested in applying quantitative tools to help support management issues."
+  },
+  {
+    "objectID": "research_everglades.html#crocodilians",
+    "href": "research_everglades.html#crocodilians",
+    "title": "Everglades Reptiles",
+    "section": "Crocodilians",
+    "text": "Crocodilians\n\n\n\nIn collaboration with the Croc Docs, I worked on native crocodilians – American alligators and American crocodiles – in the Everglades. In addition to field work, I contributed to several manuscripts.\nWe published a paper examining the role of extreme cold spells on limiting the distribution of tropical reptiles in the subtropics (Mazzotti et al. 2016). That paper won the 2017 UF/IFAS High Impact Research Publication award.\nWe published a paper looking at the influence of salinity on American crocodile abundance in Everglades National Park (Mazzotti et al. 2019). A key goal of Everglades Restoration is to increase the flow of freshwater into Florida Bay, reducing high salinities. I led the statistical analysis for this manuscript."
+  },
+  {
+    "objectID": "research_everglades.html#sea-turtles-and-diamondback-terrapins",
+    "href": "research_everglades.html#sea-turtles-and-diamondback-terrapins",
+    "title": "Everglades Reptiles",
+    "section": "Sea Turtles and Diamondback Terrapins",
+    "text": "Sea Turtles and Diamondback Terrapins\nAs a contractor for USGS, I worked with Dr. Kristen Hart, known for her work with turtles (sea turtles and diamondback terrapins). I regularly contributed to field work for these projects over the course of my time in south Florida, but I primarily contributed to data management and analysis for these projects.\n\nGraduate Students\nAs a master’s student, I peer-mentored a colleague and friend through data analysis for projects on acoustic receiver range testing (Selby et al. 2016) and hawksbill turtle space use (Selby et al. 2019).\nIn my role as a data analyst, I mentored two graduate students through data analysis and publication, working on green turtles (Roche et al. 2021) and diamondback terrapins (Denton et al. 2019).\n\n\nBiotelemetry and Space Use\n\n\n\n\n\nA satellite-tagged loggerhead turtle returning to the water. Photo by BJS.\n\n\n\nAs animal space-use is one of my primary interests and areas of expertise, I worked on several turtle projects on this topic. I contributed data management and analysis for papers on loggerhead (Hart et al. 2020), green (Griffin et al. 2020), and hawksbill (Selby et al. 2019) turtles, as well as an important paper evaluating the protected area use of all three species (Roberts and Smith et al. 2021; co-first authors). We contributed the data that I helped collect and manage to a global-scale analysis of marine protected areas (Conners et al. 2022).\nI’ve also contributed to work evaluating the performance and retention of various biotelemetry tags on juvenile (Smith et al. 2019) and adult (Hart et al. 2021) sea turtles.\n\n\n\nPopulation Dynamics\nAnother theme in my turtle work has been population dynamics. We published on observations of loggerhead turtles becoming reproductively mature at smaller sizes (Benscoter et al. 2022), and we used a structured-population simulation approach to evaluate possible causes of a diamondback terrapin decline (Guzy et al. 2025)."
+  },
+  {
+    "objectID": "pubs/smith_etal_risk-taking.html",
+    "href": "pubs/smith_etal_risk-taking.html",
+    "title": "Elk Risk Taking with Age",
+    "section": "",
+    "text": "Fig. 4E, showing that daily mean risk taking with wolves decreases with elk age.\n“Prey age modifies risk-taking behavior in a multi-predator environment.”\nin revision at Ecology Letters\nPre-print Page"
+  },
+  {
+    "objectID": "pubs/smith_etal_risk-taking.html#quick-summary",
+    "href": "pubs/smith_etal_risk-taking.html#quick-summary",
+    "title": "Elk Risk Taking with Age",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nAs prey age past their prime, their vulnerability to predation often changes. This should be expected to change the cost-benefit calculation of the food-safety tradeoff. We fit step selection functions (SSFs) to quantify complex habitat selection behavior by elk. In a second stage, we estimated risk-taking from these fitted models. Elk decrease their risk-taking with wolves, but not with cougars, as expected based on the predators’ different hunting modes."
+  },
+  {
+    "objectID": "pubs/smith_etal_risk-taking.html#abstract",
+    "href": "pubs/smith_etal_risk-taking.html#abstract",
+    "title": "Elk Risk Taking with Age",
+    "section": "Abstract",
+    "text": "Abstract\nMany species of animals undergo senescence, impacting predator-prey relationships, yet how senescing prey adjust their risk-taking behavior is poorly understood. We used integrated step selection analysis to quantify risk-taking from empirical data. A graphical framework of age-dependent adaptive risk-taking predicted – and our empirical analysis found – a reduction in female elk (Cervus canadensis) risk-taking with age toward wolves (Canis lupus) but not cougars (Puma concolor), underscoring the role of predator hunting mode in ecological dynamics. We estimated average risk-taking toward wolves would be 42% lower in a population with median age 10 versus 4 years, highlighting how a prey population’s age structure likely impacts risk-induced trait responses and the potential emergence of predation-risk effects. Our findings suggest that altered risk-taking may be an adaptive behavioral shift rather than a passive consequence of physical decline. Such adaptive changes to risk-taking may represent an underappreciated link between individual behavior and community-level coexistence."
+  },
+  {
+    "objectID": "pubs/smith_etal_risk-taking.html#code-and-data",
+    "href": "pubs/smith_etal_risk-taking.html#code-and-data",
+    "title": "Elk Risk Taking with Age",
+    "section": "Code and Data",
+    "text": "Code and Data\nCode this manuscript is available on GitHub, archived via Zenodo (DOI: 10.5281/zenodo.21403405).\nData are available separately through Zenodo (DOI: 10.5281/zenodo.21402472)."
+  },
+  {
+    "objectID": "pubs/smith_etal_gam.html",
+    "href": "pubs/smith_etal_gam.html",
+    "title": "Seasonal SSF with GAM",
+    "section": "",
+    "text": "A figure showing how the selection coefficient for distance to agriculture changes with season. Solid black line shows population mean, light lines show individual random slopes. Colored boxes show coefficients from separate seasonal models (and range of random slopes) for comparison.\n“Estimating seasonally varying habitat selection with GAMs and SSFs”\nin prep. Target journal: Journal of Applied Ecology\nTBD"
+  },
+  {
+    "objectID": "pubs/smith_etal_gam.html#quick-summary",
+    "href": "pubs/smith_etal_gam.html#quick-summary",
+    "title": "Seasonal SSF with GAM",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nRecent work (Klappstein et al. 2024) showed how to fit step selection functions (SSFs) using generalized additive models (GAMs). I was interested in the case where selection strengths vary seasonally, a case where most practitioners would fit separate seasonal models. I instead used GAMs to estimate the seasonal changes as smooth functions. The fitted model outperformed separate seasonal models because it was able to parsimoniously borrow information across seasons."
+  },
+  {
+    "objectID": "pubs/smith_etal_gam.html#abstract",
+    "href": "pubs/smith_etal_gam.html#abstract",
+    "title": "Seasonal SSF with GAM",
+    "section": "Abstract",
+    "text": "Abstract\nUnderstanding the annual movements and habitat selection that give rise to the distribution of a species is critical aim of ecology. Integrated step selection analysis (iSSA) is a modern tool to quantify both movement and habitat selection. Most iSSAs focus on inference; however, a growing use of these models is prediction. A good predictive model must capture the most important drivers of space-use in a realistic way. For example, a useful model of elk (Cervus canadensis) movement in the intermountain west might include winter dynamics (e.g., selection for agriculture and avoidance of snow), spring dynamics (“greenwave surfing”), summer dynamics (proximity to water), and fall dynamics (avoidance of hunting pressure). However, since many of these habitat variables are not applicable in all seasons, a typical iSSA may not find any signal of selection. An alternative is to split the data based on a priori definitions of season, which requires sometimes arbitrary cutoffs and may result in datasets for individual seasons lacking statistical power. We took advantage of a new approach that uses generalized additive models (GAMs) to fit an iSSA for elk in northern Utah. GAMs can estimate any arbitrarily “wiggly” function, including the nonlinear relationship between habitat selection and day-of-year. We compared a single model fitted with a GAM to separate seasonal models. Our GAM estimated seasonal patterns of snow avoidance, road avoidance (a proxy for hunting pressure), and selection for private agricultural lands that matched our understanding of the system. Some of the seasonal models showed poor performance, with nonsensical point estimates (suggesting bias) and high uncertainty (low precision) expected with low statistical power. We simulated elk movements from the fitted GAM to estimate a population-level distribution, giving us an estimate of where we expect elk, on a given date, under this dynamic model. This flexible model showed improvements for inference on key habitat selection traits and prediction via simulation from fitted movement models."
+  },
+  {
+    "objectID": "pubs/smith_etal_gam.html#code",
+    "href": "pubs/smith_etal_gam.html#code",
+    "title": "Seasonal SSF with GAM",
+    "section": "Code",
+    "text": "Code\nCode will be published with the manuscript (currently in preparation)."
+  },
+  {
+    "objectID": "pubs/smith_etal_2016.html",
+    "href": "pubs/smith_etal_2016.html",
+    "title": "Python Betrayal",
+    "section": "",
+    "text": "A Burmese python in Everglades National Park.\n“Betrayal: radio-tagged Burmese pythons reveal locations of conspecifics in Everglades National Park.”\nBiological Invasions\nPublisher Page"
+  },
+  {
+    "objectID": "pubs/smith_etal_2016.html#quick-summary",
+    "href": "pubs/smith_etal_2016.html#quick-summary",
+    "title": "Python Betrayal",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nBurmese pythons are a damaging invasive species in the Florida Everglades, but their cryptic nature makes removing them very difficult. Here, we detailed a method that uses radio-tracking to remove pythons during their breeding season. We also showed that breeding occurs in particular habitat types in Everglades National Park.\nNote that while the “Judas technique” is the historical term for this method, we recognize that this term bears negative sentiments (Fitzgerald et al. 2021) and now prefer the term “scout snake” to refer to these pythons."
+  },
+  {
+    "objectID": "pubs/smith_etal_2016.html#abstract",
+    "href": "pubs/smith_etal_2016.html#abstract",
+    "title": "Python Betrayal",
+    "section": "Abstract",
+    "text": "Abstract\nThe “Judas” technique is based on the idea that a radio-tagged individual can be used to “betray” conspecifics during the course of its routine social behavior. The Burmese python (Python bivittatus) is an invasive constrictor in southern Florida, and few methods are available for its control. Pythons are normally solitary, but from December–April in southern Florida, they form breeding aggregations containing up to 8 individuals, providing an opportunity to apply the technique. We radio-tracked 25 individual adult pythons of both sexes during the breeding season from 2007–2012. Our goals were to (1) characterize python movements and determine habitat selection for betrayal events, (2) quantify betrayal rates of Judas pythons, and (3) compare the efficacy of this tool with current tools for capturing pythons, both in terms of cost per python removed (CPP) and catch per unit effort (CPUE). In a total of 33 python-seasons, we had 8 betrayal events (24 %) in which a Judas python led us to new pythons. Betrayal events occurred more frequently in lowland forest (including tree islands) than would be expected by chance alone. These 8 events resulted in the capture of 14 new individuals (1–4 new pythons per event). Our effort comparison shows that while the Judas technique is more costly than road cruising surveys per python removed, the Judas technique yields more large, reproductive females and is effective at a time of year that road cruising is not, making it a potential complement to the status quo removal effort."
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News Archive",
+    "section": "",
+    "text": "News archive (only most recent 3 are displayed on home page).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew Website Live!\n\n\nI have a new professional website, written in Quarto.\n\n\n\n\n\nDec 8, 2026\n\n\nBrian J. Smith\n\n\n\n\n\n\n\n\n\n\n\n\nNew Movement Ecology Workshops\n\n\nWe have scheduled a new round of workshops with Physalia Courses for 2027.\n\n\n\n\n\nNov 5, 2026\n\n\nBrian J. Smith\n\n\n\n\n\n\n\n\n\n\n\n\nReviews back on Elk Risk-taking\n\n\nPeer reviews back on our elk risk-taking manuscript.\n\n\n\n\n\nOct 21, 2026\n\n\nBrian J. Smith\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "news/2026-11-05.html",
+    "href": "news/2026-11-05.html",
+    "title": "New Movement Ecology Workshops",
+    "section": "",
+    "text": "We have scheduled 2027 Movement Ecology Workshops with Physalia Courses. These courses are offered online via Zoom. We teach from 14:00 - 18:00 Berlin Time (06:00 - 09:00 US Pacific Time) to facilitate participation from Europe and the US.\nJohannes and I will be teaching two courses next year:\n\nIntroduction to Analyzing Animal Movement with R; 1-3 March 2027\nAnalyzing Habitat Selection of Animals from Telemetry Data; 10-13 May 2027\n\nThe two courses are meant to be part 1 and part 2 of a series, but students can choose to take one or the other.\nPlease feel free to reach out with questions!"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Brian J. Smith, PhD",
+    "section": "",
+    "text": "E-mail\n  \n  \n      Google Scholar\n  \n  \n      ORCID\n  \n  \n      ResearchGate\n  \n  \n      GitHub\n  \n  \n      Flickr\n  \n\n  \n  \nWelcome! Thank you for your interest in my work.\n\n\nI am a quantitative ecologist with interests in space-use behavior, population dynamics, and community interactions.\nAbout me\n\n\n\n\nPhD, Utah State University, 2024\nMS, University of Florida, 2016\nBS, University of Florida, 2009\n\n\n\n\nI am currently a lecturer at the University of Idaho and Washington State University. I teach classes ranging from introductory ecology to data analysis and visualization. I also teach workshops frequently."
+  },
+  {
+    "objectID": "index.html#news",
+    "href": "index.html#news",
+    "title": "Brian J. Smith, PhD",
+    "section": "News",
+    "text": "News\nCheck out my latest news:\nView archive\n\n\n\n\n\n\n\n\n\n\nNew Website Live!\n\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew Movement Ecology Workshops\n\n\n\nNov 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nReviews back on Elk Risk-taking\n\n\n\nOct 21, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#blog-posts",
+    "href": "index.html#blog-posts",
+    "title": "Brian J. Smith, PhD",
+    "section": "Blog Posts",
+    "text": "Blog Posts\nI primarily post about quantitative methods for studying ecology.\nView all\n\n\n\n\n\n\n\n\n\n\nHelp! SSFs are hard!\n\n\n\nDec 2, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog Posts",
+    "section": "",
+    "text": "Why is habitat selection so hard?\n\n\n\n\n\nDec 2, 2026\n\n\nBrian J. Smith\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog.html#blog-posts",
+    "href": "blog.html#blog-posts",
+    "title": "Blog Posts",
+    "section": "",
+    "text": "Why is habitat selection so hard?\n\n\n\n\n\nDec 2, 2026\n\n\nBrian J. Smith\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "blog.html#from-the-archives",
+    "href": "blog.html#from-the-archives",
+    "title": "Blog Posts",
+    "section": "From the archives",
+    "text": "From the archives\nOlder materials I’ve worked on that are available elsewhere.\n\nNegative Binomial GLM Pseudo-R2\n\n2022-10-09\nShows that pseudo-R2 values for negative binomial GLMs should be much lower than for a Poisson GLM, precisely because the reason to choose a negative binomial model is to accommodate overdispersion.\n\nInteractions as Functions\n\n2022-05-06\nShows the algebra for factoring interaction terms in a linear model.\nSome parts of this post were never finished, but I explain this so often that it’s high on my list to revisit.\n\nTrig Review for Animal Movement\n\n2021-03-30\nA quick review of trigonometry from the perspective of animal movement data.\nThis is high on my list of posts to revisit, since many students have additional trig questions when working on movement data.\n\nA General Method to Calculate log-RSS\n\n2020-02-11\nShows how to use the generic R function predict() to calculate log-RSS for any class of model. It covers the seven specific cases presented by Avgar et al. (2017)."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Brian in Namibia with an African python (2008). Foreshadowing things to come!\n\n\n\nI grew up in Florida, and I attended the University of Florida as an undergraduate. I was originally an engineering major (because I was good at math!), but it never felt right. When I switched to Wildlife Ecology and Conservation, I knew I’d found the right place. My first internship (and eventual tech job) was radio-tracking Florida black bears in wildland-urban interface of Ocala National Forest. I studied abroad in Namibia, based at Cheetah Conservation Fund, which was a transformational experience; I have been back to Africa on four other occasions since then. I knew as an undergrad that I loved not only the wildlife field but also science (writ large), and I wanted to work toward a PhD and become an academic.\n\n\n\n\n\n\n\n\n\n\nA Burmese python in Everglades National Park. Photo by BJS.\n\n\n\nAfter graduating with a bachelor’s degree, I was interested in gaining more experience through field technician jobs. I worked for six months on swift foxes in South Dakota, one summer on gray wolves in Idaho, and then I started thinking about applying to grad school. I did not want to go back to Florida; I wanted to stay in the West. But for a short time, I decided to take a job radio-tracking Burmese pythons in the Everglades while I started applying for grad school. I worked on Burmese pythons for almost 10 years.\nI returned to UF for my master’s in Wildlife Ecology and Conservation, advised by Dr. Christina Romagosa. My thesis was on the spatial ecology of Burmese pythons.\n\n\n\n\n\nAfter finishing my MS, I stayed in South Florida for another three years working as a contractor to USGS in a Scientist III position. My job was largely as a data analyst, working with USGS scientists and mentoring grad students, and I led statistical analyses on many different publications during that time. All the while I was on the lookout for the right PhD program (preferably outside of Florida!).\n\n\n\n\n\n\n\n\n\nBrian with an elk antler outside of Yellowstone NP.\n\n\n\nThe right opportunity came along in 2019, when I applied for a competitive position with Drs. Dan MacNulty and Tal Avgar at Utah State University. My dissertation focused on the demographic costs of avoiding predation risk, and I worked on elk in northern Yellowstone, which face predation risk from wolves and cougars (in the winter, when bears are hibernating).\n\n\n\n\n\nAfter my PhD, I worked as a post-doctoral researcher and “Movement Data Specialist” with Dr. Kezia Manlove at Utah State University. We worked on several projects helping to provide managers at the Bureau of Land Management and the Utah Division of Wildlife Resources with state-of-the-art information on wildlife space use for management decisions. We also worked on using generalized additive models to fit step selection functions in systems where habitat selection strengths vary seasonally. During this time I moved to Moscow, ID, and worked remotely.\n\n\n\n\nLiving in Moscow, I began working with the University of Idaho. I started by teaching workshops for graduate students, and then I started teaching undergraduate classes (WLF2200, NR3210, WLF3700) and graduate classes (WLF5450, BCB5200). With Washington State University only 8 miles away across the border, I also started mentoring grad students and teaching (SOE446, SOE441) at WSU.\nI am passionate about both teaching and research, and I am currently looking for a tenure-track faculty position. I hope to stay in the West and contribute to both basic and applied science."
+  },
+  {
+    "objectID": "about.html#career-path",
+    "href": "about.html#career-path",
+    "title": "About Me",
+    "section": "",
+    "text": "Brian in Namibia with an African python (2008). Foreshadowing things to come!\n\n\n\nI grew up in Florida, and I attended the University of Florida as an undergraduate. I was originally an engineering major (because I was good at math!), but it never felt right. When I switched to Wildlife Ecology and Conservation, I knew I’d found the right place. My first internship (and eventual tech job) was radio-tracking Florida black bears in wildland-urban interface of Ocala National Forest. I studied abroad in Namibia, based at Cheetah Conservation Fund, which was a transformational experience; I have been back to Africa on four other occasions since then. I knew as an undergrad that I loved not only the wildlife field but also science (writ large), and I wanted to work toward a PhD and become an academic.\n\n\n\n\n\n\n\n\n\n\nA Burmese python in Everglades National Park. Photo by BJS.\n\n\n\nAfter graduating with a bachelor’s degree, I was interested in gaining more experience through field technician jobs. I worked for six months on swift foxes in South Dakota, one summer on gray wolves in Idaho, and then I started thinking about applying to grad school. I did not want to go back to Florida; I wanted to stay in the West. But for a short time, I decided to take a job radio-tracking Burmese pythons in the Everglades while I started applying for grad school. I worked on Burmese pythons for almost 10 years.\nI returned to UF for my master’s in Wildlife Ecology and Conservation, advised by Dr. Christina Romagosa. My thesis was on the spatial ecology of Burmese pythons.\n\n\n\n\n\nAfter finishing my MS, I stayed in South Florida for another three years working as a contractor to USGS in a Scientist III position. My job was largely as a data analyst, working with USGS scientists and mentoring grad students, and I led statistical analyses on many different publications during that time. All the while I was on the lookout for the right PhD program (preferably outside of Florida!).\n\n\n\n\n\n\n\n\n\nBrian with an elk antler outside of Yellowstone NP.\n\n\n\nThe right opportunity came along in 2019, when I applied for a competitive position with Drs. Dan MacNulty and Tal Avgar at Utah State University. My dissertation focused on the demographic costs of avoiding predation risk, and I worked on elk in northern Yellowstone, which face predation risk from wolves and cougars (in the winter, when bears are hibernating).\n\n\n\n\n\nAfter my PhD, I worked as a post-doctoral researcher and “Movement Data Specialist” with Dr. Kezia Manlove at Utah State University. We worked on several projects helping to provide managers at the Bureau of Land Management and the Utah Division of Wildlife Resources with state-of-the-art information on wildlife space use for management decisions. We also worked on using generalized additive models to fit step selection functions in systems where habitat selection strengths vary seasonally. During this time I moved to Moscow, ID, and worked remotely.\n\n\n\n\nLiving in Moscow, I began working with the University of Idaho. I started by teaching workshops for graduate students, and then I started teaching undergraduate classes (WLF2200, NR3210, WLF3700) and graduate classes (WLF5450, BCB5200). With Washington State University only 8 miles away across the border, I also started mentoring grad students and teaching (SOE446, SOE441) at WSU.\nI am passionate about both teaching and research, and I am currently looking for a tenure-track faculty position. I hope to stay in the West and contribute to both basic and applied science."
+  },
+  {
+    "objectID": "about.html#personal-interests",
+    "href": "about.html#personal-interests",
+    "title": "About Me",
+    "section": "Personal Interests",
+    "text": "Personal Interests\nA few of my personal hobbies include wildlife photography, hiking and hunting, and ice hockey.\nIf you’d like to see some of my photos, you can visit my Flickr page."
+  },
+  {
+    "objectID": "blog/2026-12-02.html",
+    "href": "blog/2026-12-02.html",
+    "title": "Help! SSFs are hard!",
+    "section": "",
+    "text": "Over the last half decade (especially since this webinar), I have gotten countless emails from graduate students that go something like this:\nMy heart melts a little bit every time I read an email like this. Working with students is the most rewarding thing I do, and I’ve always done my best to make time for these requests. Unfortunately, I’m only one person, and with the gobs of animal tracking data (Kays et al. 2015, Nathan et al. 2022) coming in around the globe, there are a lot of confused graduate students. Location data is one of the easiest ways for the public to relate to what we do as wildlife ecologists, but it’s really difficult to analyze.\nTo me, this begs the question: why is this so hard? Here’s my perspective."
+  },
+  {
+    "objectID": "blog/2026-12-02.html#why-is-habitat-selection-hard",
+    "href": "blog/2026-12-02.html#why-is-habitat-selection-hard",
+    "title": "Help! SSFs are hard!",
+    "section": "Why is habitat selection hard?",
+    "text": "Why is habitat selection hard?\nI typically begin classes in which I’m teaching habitat selection with a disclaimer: this is going to be hard. I’ve identified several reasons why most graduate students in ecology and natural resources feel overwhelmed when they’re trying to learn about habitat selection, especially when considering animal movement (e.g., SSFs). I think it comes down to that fact that this field requires skills from diverse other fields of STEM, and not necessarily beginner-level skills either:\n\nGIS (geographic information systems)\nData management/computing\nProgramming\nStatistics\nMathematics\nEcology\n\n\nGIS\nMany universities offer entire degrees or certificates in geographic information systems (GIS). Some students – even undergraduates – gain impressive GIS skill sets, but some do not. Many students from the latter group teach themselves; they figure out how to use a program like QGIS or the ecosystem of geospatial packages in R, and they may acquire some bad habits or hidden knowledge gaps along the way.\nWhen I teach habitat selection workshops, I typically have to assume a baseline amount of GIS knowledge. I assume students know things about:\n\nCoordinate reference systems (CRS) and projections\nPlanar vs. geographic coordinates\nRaster vs. vector data\nImporting non-spatial (e.g., spreadsheet) data types into a GIS\n\nBut any small knowledge gap here might actually leave a student feeling left lost in the first few minutes of trying to apply workshop code to their own data. For example, people often find themselves with raster data for their covariates in a different CRS than their animal location data. When you try to attach the covariates and get nothing back, it can be a disheartening experience.\n\n\nData management/computing\nSpeaking of raster covariates, working with large amounts of spatial data is often the first time students run into real computing issues. For example, the Rangeland Analysis Platform provides annual percent cover estimates for six cover types. The annual estimates are currently available from 1986 – 2025. If you view the directory with the GeoTIFFs here, you’ll notice there are 40 GeoTIFFs and each one is nearly 40 GB! The full dataset is nearly 1.5 TB, which is more space than a most students would have available on a laptop hard drive. Often, they only need a small piece of each of these rasters over a small number of years, but the workflow of downloading each raster and then cropping it becomes prohibitive. Most wildlife ecologists rarely get into the realm of actual Big Data, but large amounts of spatial data can approach it.\nThese large amounts of data force us to think differently about how we organize our files, where we store things, how we back them up, and how we publish them. Furthermore, they may push the limits of what a laptop can hold in RAM. This is sometimes the first time students have had to understand the differences between hard drive space, RAM, and cloud storage. Sometimes, students are even steered towards their university’s high-performance computing resources, which require an entirely different level of tech savvy to navigate.\n\n\nProgramming\nWhether you have data management issues or not, eventually, you’re going to need to write some computer code to analyze habitat selection. Our field overwhelmingly uses R, and there are at least 58 R packages specific to animal movement (Joo et al. 2020).\nI’m sure I don’t need to explain that beginners find programming difficult. Unfortunately, our field rarely teaches programming, per se. Students typically pick up bits of programming know-how while they’re learning statistics. Most users are at least somewhat self-taught through the process of struggling through their own thesis, and they pickup bad habits along the way. If the code runs, they assume it worked.\nNew R users often lack the vocabulary to precisely understand or even question how their code works. Confusing topics for R beginners include:\n\nObjects, especially:\n\nmodes of atomic objects\ndimensionality (e.g., vector, matrix, array)\na data.frame is not a matrix\na data.frame is a list\nthe range of other things a list can do\nS3 and S4 object classes\n\nQuotation marks, especially if they’re using tidyverse\nSubsetting with [ and [[\nIteration, especially:\n\nDo I really have to learn a for loop?\nNow that I’ve finally learned a for loop, why are you telling me I should use lapply()?\n\nFunctions\nPiping (either the tidyverse pipe %&gt;% or the new-ish base R pipe |&gt;)\nStyle (“Who cares what my script looks like?”)\nComments (“I know what I’m trying to do here…”)\nand many more\n\n\n\nStatistics\nStudents have a hard time learning programming when we only teach it alongside statistics. Students also have a hard time learning statistics when we only teach it alongside programming. Statistics is hard in its own right.\nI have always been quantitatively inclined. I love math, and I was immediately drawn to stats as a tool in science. During my masters, I sat down to analyze a simple dataset. I had taken two statistics classes as an undergraduate and completed my first statistics class as a graduate student. I had no idea where to start.\nGeneral introductory stats classes at universities spend a lot of time on null hypothesis significance testing, especially in the context of experimental data with continuous response variables. Students learn t-tests, ANOVA, and maybe linear regression. The emphasis is often on the inferential decision (p &lt; 0.05?) rather than quantifying patterns (e.g., effect sizes) and understanding the fundamental randomness (not all R2 should be 0.99). This approach doesn’t translate well to wildlife ecology, so graduate students can struggle with connecting their introductory stats classes to GLMs and mixed models. They find themselves looking for strict rules rather than understanding that analysis is the art of navigating trade-offs (and that all models are wrong).\nBut then we arrive at habitat selection models. Resource selection functions (RSFs) and step selection functions (SSFs) are their own models, with their own likelihoods. But in practice (conditional) logistic regression serves as a convenient fitting “trick” for approximating the likelihood of RSFs and SSFs (under certain conditions). Practitioners see glm(..., family = binomial()) and think, “Oh, logistic regression, I know that.” Unfortunately, they then proceed to make a series of mistakes because these models are not logistic regression. This misunderstanding was a main reason we wrote “A ‘How to’ guide for interpreting parameters in habitat-selection analyses” (Fieberg et al. 2021).\nHabitat selection models often have other complexities, too. Things like residual spatial autocorrelation, repeated measures of individuals, etc. The solutions require more advanced statistics, far removed from the general introduction they got as new grad students.\n\n\nMathematics\nAnd it’s not just hard stats – there’s other hard math.\nRandom walks underlie most of what we do in the field of animal movement. Random walks can have bias and/or correlation, and there are many ways to conceptualize both. There are discrete time random walks, like those that underpin SSFs. But there are also continuous time random walks, specified as differential equations. You thought Brownian motion and Ornstein-Uhlenbeck processes were just for physicists? An Ornstein-Uhlenbeck process on position gives a biased random walk (with attraction toward a centroid) but an Ornstein-Uhlenbeck process on velocity gives a correlated random walk (with attraction to a direction and speed). Want to calculate step lengths and turn angle from GPS points? Better freshen up on trigonometry.\n\n\nEcology\nFor most of the students I hear from, ecology – whether basic or applied – is their main interest. They know ecology is hard, but this is the kind of hard they signed up for. I don’t mean to write a comprehensive description of why ecology is hard (maybe check this out instead); rather, I’ll point out some things that I think are often overlooked in habitat selection analyses. These are not just challenges but also opportunities.\n\nCorrelation is not causation\nThe undergraduates I teach know this. A habitat selection model might tell you that (given a particular context) a particular critter is 3 times more likely to select forest over grassland. But that is correlative, not causal. Are they in the forest for the shade? That pattern is not likely to hold at night. Are they there to avoid predation risk? Probably depends on the predator. Are they there because the understory has lots of food? Not all understories are created equal. The model quantifies correlation, but we still need good study design and the hypothetico-deductive method if we want to develop understanding of process from patterns.\n\n\nFitness consequences\nHabitat selection theory (Rosenzweig 1981) is built on the assumption that habitat selection has strong fitness consequences. Yet we rarely have data on fitness (or any reasonable proxy) to go along with our individual tracking data. Sometimes, organisms exhibit maladaptive habitat selection (an ecological trap; Schlaepfer et al. 2002). Sometimes, populations experience source-sink dynamics (Pulliam 1988). Because habitat selection is density-dependent (see my work on this), there should be a link between habitat selection and population dynamics (e.g., Fretwell and Lucas 1970, Rosenzweig et al. 1991, Matthiopoulos et al. 2015).\n\n\nContext dependence\nSpeaking of density-dependence, habitat selection suffers from a deplorable excess of context dependence. Yes, habitat selection depends on population density. It also depends on a lot of other factors (we reviewed some of them in Winter et al. 2024). Availability dependence is also known as the functional response in habitat selection (Mysterud and Ims 1998, Matthiopoulos et al. 2011). Other factors on which habitat selection behaviors depend include: age, physiological state, perceived risk, and seasonality (see McLoughlin et al. 2010 and Northrup et al. 2021)"
+  },
+  {
+    "objectID": "blog/2026-12-02.html#are-there-solutions",
+    "href": "blog/2026-12-02.html#are-there-solutions",
+    "title": "Help! SSFs are hard!",
+    "section": "Are there solutions?",
+    "text": "Are there solutions?\nOkay, okay, habitat selection is hard! So what are we going to do about it?\nThe fact is, all over the world, researchers and agencies are putting GPS tags (or other trackers) on animals. I imagine many of the agencies deploying tags are planning to get a graduate student to work on the data. To set those students up for success, I think we need a few things:\n\nBetter undergraduate training in the hard things.\nMore mentors with expertise in movement and habitat selection.\nMore resources online for those who are new.\n\n\nUndergraduate Training\nBetter undergraduate training in the hard things (from above) will produce technicians and graduate students better equipped to hit the ground running. As a field, we’ve already started moving in this direction in many undergraduate programs.\n\nGIS (geographic information systems)\nThis is much more common than it was 20 years ago. Many professors and academic advisors recommend that wildlife and natural resources students take GIS classes. Not only is this a useful and marketable skill in our field, but it transfers well to other careers. For example, many government agencies – from small municipalities to nations – hire students into good careers for their GIS skills.\n\n\nData management/computing\nMy nephew was born 18 years ago. When he was very little, I would watch him interacting with touchscreens and computers, and I thought, “Wow, his generation is going to be natively tech savvy.” I was so wrong. As smartphones and tablets have replaced computers as the main way we access the internet, user-friendly apps have replaced programming. Everything comes with default settings, and plug-and-play has become automatic.\nMaybe it was the same way with cars? Before the Ford Model T, I’m guessing most car owners had to know how every part worked to get the thing rolling. Today, many drivers probably don’t know the car has gears. As the technology became a ubiquitous part of life, it became user-friendly.\nBut we still have mechanics and gearheads that really know how cars work. We need them. And when we hire field technicians to work on wildlife in remote places, we value people that know how to jump a battery and change a tire. I think we also need that level of knowledge about computing. Not everyone needs to know the difference between a hard drive and RAM, but wildlife ecologists do. Even field technicians and agency biologists need to manage data, create visualizations (including maps), and write reports. A better-than-average set of computing skills goes a long way in our field (even if generative AI is rapidly getting better at this).\n\n\nProgramming\nWe need to teach programming, per se (even if generative AI is rapidly getting better at this). Again, much of our field has already recognized this, and it’s now commonplace for undergraduates to have more exposure to R. But we need to do a better job of separating the programming from the statistics. I don’t believe AI will replace this, but I do believe students will need to learn to work with AI to write code.\n\n\nStatistics\nI’ve noticed something remarkable over the years of reviewing basic statistics with students. When they’re trying to understand linear regression, if you ask them what the equation of a line is, they can get very confused. If you prompt them to remember Algebra I, they can immediately tell you:\n\\[y = mx + b\\]\nI’ve tried it with entire classes of students – even undergraduates. Prompt them to remember algebra, and you’ll get an immediate chorus. They all know it. They can even tell you that \\(m\\) is the slope and \\(b\\) is the y-intercept.\nAlgebra has been around for 4000 years, and it has had that name for around 1200 years.\nThe field of statistics is maybe 300-years-old, but the modern frequentist statistics we teach to undergrads is barely 100-years-old.\nWe’re good at teaching algebra. We’re bad at teaching statistics. We need to get better (see, e.g., Kay et al. 2026, Acevedo 2020, Ellison and Dennis 2010, Hobbs and Hillborn 2006).\n\n\nMathematics\nMany wildlife and natural resources undergraduates are math-averse. In my experience, some percentage of students in a class will immediately check out if you put an equation on a slide – even worse if the parameters include Greek letters. Much has been written about math and stats anxiety in new graduate students (e.g., Cuddington et al. 2023).\nAs a result, many introductory courses avoid math altogether. I don’t entirely disagree with this, but I think we can do a better job easing students into quantitative literacy.\nI have found that if you are compassionate, acknowledge students’ existing anxiety, and tell them why math will be useful for them, they will come along. Just simply getting new ecology students comfortable with equations for exponential and logistic growth can help reduce their anxiety about mathematical models.\n\n\nEcology\nSpeaking of mathematical models, I think our students need to understand that ecology – like other sciences – develops by confronting theory with data. We use theory (often formulated mathematically) to examine the logical consequences of our first-principles explanations. Then we compare those predictions with data. This is the heart of the hypothetico-deductive method.\nStudents also need to keep the big picture in mind. Ecology is not primarily concerned with the behaviors of individuals. Yet movement ecology and habitat selection follow on from the traditions of behavioral ecology. We seek to understand how these individual behaviors scale up to affect populations, communities, and ecosystems. Students with an eye on the big picture will understand why context dependence is important, and why hand-waving that context depedence is hard won’t move us forward.\n\n\n\nMore Mentors\nWhen we have quantitatively inclined graduate students, we need to connect them with the resources to develop this expertise and share it with others. Similarly, when we have graduate students with interests in teaching, we need to help connect them to these quantitative methods to share with the next generation.\nThere are more of us all the time, but the demand is still greater than the supply.\n\n\nOnline Resources\nAnd because the demand is greater than the supply, we need resources for self-directed learners. Some great resources have emerged in the last few years, particularly in the peer-reviewed literature (e.g., Fieberg et al. 2021, Northrup et al. 2021), but also online (e.g., Matthiopoulos, Fieberg, and Aarts 2023).\nAnd that’s what I’m trying to do here. I have many resources for one-on-one meetings, for peer reviews of manuscripts, for a single email thread, or for a small group. My hope is that I can use this space to make some of that material accessible to everyone.\nSo keep an eye on this space. If you have requests or ideas, let me know. I’m still just one person, so I can’t promise I’ll get to them all. But if you’d like to contribute, let me know that, too!\nAnd maybe one day soon, generative AI will be able to get an RSF right."
+  },
+  {
     "objectID": "credits.html",
     "href": "credits.html",
     "title": "Website Inspiration Credits",
     "section": "",
     "text": "This is a Quarto Website created in RStudio. If you are interested in the source code that creates this website, feel free to checkout the GitHub repo for this site.\nParts were inspired by the Quarto Academic Website Template adapted by Dr. Gang He. Dr. He also provides links to some other useful resources here."
+  },
+  {
+    "objectID": "news/2026-10-21.html",
+    "href": "news/2026-10-21.html",
+    "title": "Reviews back on Elk Risk-taking",
+    "section": "",
+    "text": "I’m excited to have gotten peer reviews back from Ecology Letters on my elk risk-taking manuscript!\nThe editor has dubbed it a “major revision,” but the reviewers were generally very positive and have provided us with some useful feedback."
+  },
+  {
+    "objectID": "news/2026-12-08.html",
+    "href": "news/2026-12-08.html",
+    "title": "New Website Live!",
+    "section": "",
+    "text": "Hello world!\nThis is my new website, written in Quarto with RStudio. For more information, see the credits page. Some of it is still a work-in-progress.\nThis reformat has been a long time coming, and it will hopefully facilitate me posting some of my more useful resources as blog posts. Stay tuned!"
+  },
+  {
+    "objectID": "pubs/fieberg_etal_2021.html",
+    "href": "pubs/fieberg_etal_2021.html",
+    "title": "RSF/SSF Interpretation",
+    "section": "",
+    "text": "Fig. 4 from Fieberg et al. 2021\n“A ‘How to’ guide for interpreting parameters in habitat-selection analyses.”\nJournal of Animal Ecology\nPublisher Page"
+  },
+  {
+    "objectID": "pubs/fieberg_etal_2021.html#quick-summary",
+    "href": "pubs/fieberg_etal_2021.html#quick-summary",
+    "title": "RSF/SSF Interpretation",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nHabitat selection analyses, including resource-selection functions (RSFs) and step-selection functions (SSFs), are increasingly common in the literature but are frequently misunderstood, especially since (conditional) logistic regression is used as a fitting “trick” for these models. In this paper, we explained how to properly interpret these models.\nThe appendices are particularly useful: Appendix A shows R code examples for RSFs (aka, HSFs). Appendix B shows R code examples for SSFs."
+  },
+  {
+    "objectID": "pubs/fieberg_etal_2021.html#abstract",
+    "href": "pubs/fieberg_etal_2021.html#abstract",
+    "title": "RSF/SSF Interpretation",
+    "section": "Abstract",
+    "text": "Abstract\n\nHabitat-selection analyses allow researchers to link animals to their environment via habitat-selection or step-selection functions, and are commonly used to address questions related to wildlife management and conservation efforts. Habitat-selection analyses that incorporate movement characteristics, referred to as integrated step-selection analyses, are particularly appealing because they allow modelling of both movement and habitat-selection processes.\nDespite their popularity, many users struggle with interpreting parameters in habitat-selection and step-selection functions. Integrated step-selection analyses also require several additional steps to translate model parameters into a full-fledged movement model, and the mathematics supporting this approach can be challenging for many to understand.\nUsing simple examples, we demonstrate how weighted distribution theory and the inhomogeneous Poisson point process can facilitate parameter interpretation in habitat-selection analyses. Furthermore, we provide a ‘how to’ guide illustrating the steps required to implement integrated step-selection analyses using the amt package\nBy providing clear examples with open-source code, we hope to make habitat-selection analyses more understandable and accessible to end users."
+  },
+  {
+    "objectID": "pubs/smith_etal_2023.html",
+    "href": "pubs/smith_etal_2023.html",
+    "title": "Elk DDHS",
+    "section": "",
+    "text": "Fig. 5 from Smith et al. 2023\n“Density-dependent habitat selection alters drivers of population distribution in northern Yellowstone elk.”\nEcology Letters\nPublisher Page"
+  },
+  {
+    "objectID": "pubs/smith_etal_2023.html#quick-summary",
+    "href": "pubs/smith_etal_2023.html#quick-summary",
+    "title": "Elk DDHS",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nHabitat selection and population dynamics are intertwined – especially through density dependent habitat selection (DDHS). Here, we showed that DDHS changes the balance of the food-safety tradeoff and changes population distribution."
+  },
+  {
+    "objectID": "pubs/smith_etal_2023.html#abstract",
+    "href": "pubs/smith_etal_2023.html#abstract",
+    "title": "Elk DDHS",
+    "section": "Abstract",
+    "text": "Abstract\nAlthough it is well established that density dependence drives changes in organismal abundance over time, relatively little is known about how density dependence affects variation in abundance over space. We tested the hypothesis that spatial trade-offs between food and safety can change the drivers of population distribution, caused by opposing patterns of density-dependent habitat selection (DDHS) that are predicted by the multidimensional ideal free distribution. We addressed this using winter aerial survey data of northern Yellowstone elk (Cervus canadensis) spanning four decades. Supporting our hypothesis, we found positive DDHS for food (herbaceous biomass) and negative DDHS for safety (openness and roughness), such that the primary driver of habitat selection switched from food to safety as elk density decreased from 9.3 to 2.0 elk/km2. Our results demonstrate how population density can drive landscape-level shifts in population distribution, confounding habitat selection inference and prediction and potentially affecting community-level interactions."
+  },
+  {
+    "objectID": "pubs/smith_etal_2023.html#code-and-data",
+    "href": "pubs/smith_etal_2023.html#code-and-data",
+    "title": "Elk DDHS",
+    "section": "Code and Data",
+    "text": "Code and Data\nCode and data for this manuscript are available on GitHub, archived via Zenodo (DOI: 10.5281/zenodo.6687904)."
+  },
+  {
+    "objectID": "pubs/smith_etal_nce.html",
+    "href": "pubs/smith_etal_nce.html",
+    "title": "Elk NCE",
+    "section": "",
+    "text": "Fig. 4.4B, showing the decrease in probability of parturition with increasing wolf avoidance (a nonconsumptive effect). Total exposure to wolf risk (colors) mediates the relationship.\n“Weak non-consumptive effects of predators on prey reproductive rate in a free-living system”\nin prep, but see Chapter IV of my dissertation.\nMy Dissertation"
+  },
+  {
+    "objectID": "pubs/smith_etal_nce.html#quick-summary",
+    "href": "pubs/smith_etal_nce.html#quick-summary",
+    "title": "Elk NCE",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nNonconsumptive effects (NCEs) occur when prey exhibit a costly response to predation risk that is significant enough that it affects prey survival, reproduction, or population growth rates. While there is a body of theoretical and experimental work showing that NCEs can drive system dynamics, little evidence shows this in free-living systems. Using integrated step selection analysis (iSSA), I quantified individual elk risk avoidance and linked it to an individual fitness outcome: parturition rate. I showed that an NCE likely occurs in this system, but that it was weak, suggesting it has not been a main driver of elk population dynamics in the last few decades."
+  },
+  {
+    "objectID": "pubs/smith_etal_nce.html#abstract",
+    "href": "pubs/smith_etal_nce.html#abstract",
+    "title": "Elk NCE",
+    "section": "Abstract",
+    "text": "Abstract\nPredators affect prey by either killing and eating them (the consumptive effect) or by costly risk-induced trait responses (RITRs) that ultimately reduce prey vital rates and/or abundances (the nonconsumptive effect, NCE). Theory and experiments suggest NCEs may be strong drivers of system dynamics, but little evidence exists showing this in unmanipulated systems. I mechanistically quantified a potential NCE of predators (wolves and cougars) on their prey (elk) in a free-living system, while controlling for hypothesized alternative drivers. I used a novel approach to measure risk avoidance in elk using integrated step selection analysis. I found that risk avoidance with respect to wolves and cougars both lowered parturition rates in elk, a rare demonstration of an NCE in a natural system. However, the effect was weak: with respect to wolves, an individual with a one standard deviation increase in the RITR over the mean was only expected to experience an 8.5% decrease in probability of parturition (79.3% to 70.8%). This effect alone is unlikely to have had a large effect on elk population dynamics in this system. My work on NCEs in this system addresses the challenge of assigning causality from unmanipulated field patterns, an important step that ecologists have traditionally considered critical for establishing the broad ecological relevance of a process. My work also contributes to our understanding of predator-prey dynamics in this system, suggesting that while an NCE is likely to exist, it is unlikely to be a strong driver of prey population dynamics."
+  },
+  {
+    "objectID": "pubs/smith_etal_nce.html#code-and-data",
+    "href": "pubs/smith_etal_nce.html#code-and-data",
+    "title": "Elk NCE",
+    "section": "Code and Data",
+    "text": "Code and Data\nCode and data will be published with the manuscript (currently in preparation)."
+  },
+  {
+    "objectID": "pubs.html",
+    "href": "pubs.html",
+    "title": "Publications",
+    "section": "",
+    "text": "View my publications on  Google Scholar"
+  },
+  {
+    "objectID": "pubs.html#publication-highlights",
+    "href": "pubs.html#publication-highlights",
+    "title": "Publications",
+    "section": "Publication Highlights",
+    "text": "Publication Highlights\n\n\n\n\n\n\n\n\n\n\nSeasonal SSF with GAM\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nDec 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk NCE\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk Risk Taking with Age\n\n\nSmith et al. in revision. Ecology Letters.\n\n\n\nBrian J. Smith\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk DDHS\n\n\nSmith et al. 2023. Ecology Letters.\n\n\n\nBrian J. Smith\n\n\nDec 26, 2022\n\n\n\n\n\n\n\n\n\n\n\n\n\nRSF/SSF Interpretation\n\n\nFieberg et al. 2021. Journal of Animal Ecology.\n\n\n\nBrian J. Smith\n\n\nFeb 14, 2021\n\n\n\n\n\n\n\n\n\n\n\n\n\nPython Betrayal\n\n\nSmith et al. 2016. Biological Invasions.\n\n\n\nBrian J. Smith\n\n\nJul 5, 2016\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "pubs.html#full-publication-list",
+    "href": "pubs.html#full-publication-list",
+    "title": "Publications",
+    "section": "Full Publication List",
+    "text": "Full Publication List\n\n\nSmith, B.J., Avgar, T., Peacor, S.D., Stahler, D.R., Metz, M.C., Rabe, J.W., Binder, W., & MacNulty, D.R. in revision. Prey age modifies risk-taking behavior in a multi-predator environment. Ecology Letters\n\n\nFletcher, R.J., Iezzi, M., Marx, A., Onorato, D., Poli, C., Sefair, J., Smith, B.J., Van Der Kerk, M., & Valle, D. 2026. Predicting connectivity from movement trajectories and step selection. Ecography DOI: 10.1002/ecog.08790\n\n\nFranke, B.H., Schipper, A.M., Avgar, T., Börger, L., Chatterjee, N., Müller, T., Smith, B.J., …, & Tucker, M.A. 2026. Local and landscape‐level environmental conditions drive habitat selection across terrestrial mammal species. Global Ecology and Biogeography 35: e70212. DOI: 10.1111/geb.70212\n\n\nPatchett, R., Smith, B.J., Thaxter, C.B., Burton, N.H.K., Franke, H., Yanco, S.W., …, & Rutz, C. 2025. Habitat selection of three gull species in response to sudden changes in human mobility. Proceedings of the Royal Society B: Biological Sciences 292: 20252482. DOI: 10.1098/rspb.2025.2482\n\n\nLandry, S., Smith, B.J., Stuber, E.; Espinosa, S., & Dahlgren, D. 2026. Dusky grouse seasonal resource selection in the Great Basin isolated mountain ranges of Nevada, USA. Wildlife Biology 2026: e01462. DOI: 10.1002/wlb3.01462\n\n\nGuzy, J.C., Smith, B.J., Denton, M.J., Cherkiss, M.S., Roche, D.C., Crowder, A.G., & Hart, K.M. 2025. Interpreting a sudden population decline in a long-lived species (Malaclemys terrapin rhizophorarum). Ecology and Evolution 15 (5): e71347. DOI: 10.1002/ece3.71347\n\n\nRabe, J.W., Binder, W.J., Anton, C.B., Meyer, C.J., Metz, M.C., Smith, B.J., Ruth, T.K., Murphy, K.M., Bump, J.K., Smith, D.W., & Stahler, D.R. 2025. Prey size mediates interference competition and predation dynamics in a large carnivore community. Communications Biology 8: 424. DOI: 10.1038/s42003-025-07779-5\n\n\nWinter, V.A., Smith, B.J., Berger, D.J., Hart, R.B., Huang, J., Manlove, K., Buderman, F.E., & Avgar, T. 2024. Forecasting animal distribution through individual habitat selection: insights for population inference and transferable predictions. Ecography DOI: 10.1111/ecog.07225\n\n\nVan Deursen, J., Creany, N., Smith, B., Freimund, W., Avgar, T., & Monz, C.A. 2024. Recreation specialization: Resource selection functions as a predictive tool for protected area recreation management. Applied Geography 167: 103276. DOI: 10.1016/j.apgeog.2024.103276\n\n\nDemopoulos, A.W.J., Smith, B.J., Bourque, J., Chaytor, J.D., McClain-Counts, J., Prouty, N., Ross, S.W., Brooke, S., Duineveld, G., & Mienis, F. 2024. Consumer isoscapes reveal heterogeneous food webs in deep-sea submarine canyons and adjacent slopes. Progress in Oceanography 223: 103231. DOI: 10.1016/j.pocean.2024.103231\n\n\nSigner, J., Fieberg, J., Reineking, B., Schlaegel, U., Smith, B.J., Balkenhol, N., & Avgar, T. 2024. Simulating animal space use from fitted integrated Step-Selection Functions (iSSF). Methods in Ecology and Evolution 15 (1): 43-50. DOI: 10.1111/2041-210X.14263\n\n\nGuzy, J.C., Falk, B.G., Smith, B.J., Willson, J.D., Reed, R.N., Aumen, N.G., Avery, M.L., Bartoszek, I.A., Campbell, E., Cherkiss, M.S., Claunch, N.M., Currylow, A.F., Dean, T., Dixon, J., Engeman, R., Funck, S., Gibble, R., Hengstebeck, K.C., Humphrey, J.S., Hunter, M.E., Josimovich, J.M., Ketterlin, J., Kirkland, M., Mazzotti, F.J., McCleery, R., Miller, M.A., McCollister, M., Parker, M.R., Pittman, S.E., Rochford, M., Romagosa, C., Roybal, A., Snow, R.W., Spencer, M.M., Waddle, J.H., Yackel Adams, A.A., & Hart, K.M. 2023. Burmese pythons in Florida: A synthesis of biology, impacts, and management tools. NeoBiota 80: 1-119. DOI: 10.3897/neobiota.80.90439\n\n\nSmith, B.J., MacNulty, D.R. Stahler, D.R., Smith, D.W., & Avgar, T. 2023. Density-dependent habitat selection alters drivers of population distribution in northern Yellowstone elk. Ecology Letters 26 (2): 245-256. DOI: 10.1111/ele.14155\n\n\nConners, M.G., Sisson, N.B., Agamboue, P.D., Atkinson, P.W., Baylis, A.M., Benson, S.R., Block, B.A., Bograd, S.J., Bordino, P., Bowen, W., Brickle, P., Bruno, I.M., Carman, V.G., Champagne, C.D., Crocker, D.E., Costa, D.P., Dawson, T.M., Deguchi, T., Dewar, H., Doherty, P.D., Eguchi, T., Formia, A., Godley, B.J., Graham, R.T., Gredzens, C., Hart, K.M., Hawkes, L.A., Henderson, S., Henry III, R.W., Hückstädt, L.A., Irvine, L.M., Kienle, S.S., Kuhn, C.E., Lidgard, D., Loredo, S.A., Mate, B.R., Metcalfe, K., Nzegoue, J., Oliwina, C.K.K., Orben, R.A., Ozaki, K., Parnell, R., Pike, E.P., Robinson, P.W., Rosenbaum, H.C., Sato, F., Shaffer, S.A., Shaver, D.J., Simmons, S.E., Smith, B.J., Sounguet, G., Suryan, R.M., Thompson, D.R., Tierney, M., Tilley, D., Young, H.S., Warwick-Evans, V., Weise, M.J., Wells, R.S., Wilkinson, B.P., Witt, M.J., & Maxwell, S.M. 2022. Mismatches in scale between highly mobile marine megafauna and marine protected areas. Frontiers in Marine Science 9: 897104. DOI: 10.3389/fmars.2022.897104\n\n\nBenscoter, A.M., Smith, B.J., & Hart, K.M. 2022. Loggerhead marine turtles (Caretta caretta) nesting at smaller sizes than expected in the Gulf of Mexico: Implications for turtle behavior, population dynamics, and conservation. Conservation Science and Practice 4 (1): e581. DOI: 10.1111/csp2.581\n\n\nRoche, D.C., Cherkiss, M.S., Smith, B.J., Burkholder, D.A., & Hart, K.M. 2021. Stable isotopes used to infer trophic position of green turtles (Chelonia mydas) from Dry Tortugas National Park, Gulf of Mexico, United States. Regional Studies in Marine Science 48: 102011. DOI: 10.1016/j.rsma.2021.102011\n\n\nPicardi, S., Ranc, N., Smith, B.J., Coates, P.S., Mathews, S.R., & Dahlgren, D.K. 2021. Individual variation in temporal dynamics of post-release habitat selection. Frontiers in Conservation Science 2: 703906. DOI: 10.3389/fcosc.2021.703906\n\n\nBartoszek, I., Smith, B.J., Reed, R.N., & Hart, K.M. 2021. Spatial ecology of invasive Burmese pythons in southwestern Florida. Ecosphere 12 (6): e03564. DOI: 10.1002/ecs2.3564\n\n\nFieberg, J., Signer, J., Smith, B.J., & Avgar, T. 2021. A ‘how-to’ guide for interpreting parameters in habitat-selection analyses. Journal of Animal Ecology 90: 1027-1043. DOI: 10.1111/1365-2656.13441\n\n\nRoberts, K.E., Smith, B.J., Burkholder, D., & Hart, K.M. 2021. Evaluating the use of marine protected areas by endangered species: A habitat selection approach. Ecological Solutions and Evidence 2: e12035. DOI: 10.1002/2688-8319.12035\n\n\nHart, K.M., Guzy, J.C., & Smith, B.J. 2021. Drivers of realized satellite tracking duration in marine turtles. Movement Ecology 9 (1): 1-14. DOI: 10.1186/s40462-020-00237-3\n\n\nWhitney, N.M., White, C.F., Smith, B.J., Cherkiss, M.S., Mazzotti, F.J., & Hart, K.M. 2021. Accelerometry to study fine-scale activity of invasive Burmese pythons (Python bivittatus) in the wild. Animal Biotelemetry 9 (1): 1-13. DOI: 10.1186/s40317-020-00227-7\n\n\nGriffin, L.P., Smith, B.J., Cherkiss, M.S., Crowder, A.G., Pollock, C.G., Hillis-Starr, Z., Danylchuk, A.J., & Hart, K.M. 2020. Space use and relative habitat selection for immature green turtles within a Caribbean marine protected area. Animal Biotelemetry 8: 22. DOI: 10.1186/s40317-020-00209-9\n\n\nPicardi, S., Smith, B.J., Boone, M.E., Frederick, P.C., Cecere, J.G., Rubolini, D., Serra, L., Pirrello, S., Borkhataria, R.R., & Basille, M. 2020. Analysis of movement recursions to detect reproductive events and estimate their fate in central place foragers. Movement Ecology 8: 24. DOI: 10.1186/s40462-020-00201-1\n\n\nHart, K.M., Lamont, M.M., Iverson, A.R., Smith, B.J. 2020. The Importance of the Northeastern Gulf of Mexico to Foraging Loggerhead Sea Turtles. Frontiers in Marine Science 7: 330. DOI: 10.3389/fmars.2020.00330\n\n\nSmith, B.J., Selby, T.H., Cherkiss, M.S., Crowder, A.G., Hillis-Starr, Z., Pollock, C.G., & Hart, K.M. 2019. Acoustic tag retention rate varies between juvenile green and hawksbill sea turtles. Animal Biotelemetry 7: 15. DOI: 10.1186/s40317-019-0177-3\n\n\nSelby, T.H., Hart, K.M., Smith, B.J., Pollock, C.J., Hillis-Starr, Z., & Oli, M.K. 2019. Juvenile hawksbill residency and habitat-use within a Caribbean marine protected area. Endangered Species Research 40: 53-64. DOI: 10.3354/esr00975\n\n\nDemopoulos, A.W.J., McClain-Counts, J., Bourque, J.R., Prouty, N., Smith, B.J., Brooke, S., Ross, S.W., & Ruppel, C. 2019. Examination of Bathymodiolus childressi nutritional sources, isotopic niches, and food-web linkages at two seeps in the US Atlantic margin using stable isotope analysis and mixing models. Deep Sea Research Part I: Oceanographic Research Papers 148: 53-66. DOI: 10.1016/j.dsr.2019.04.002\n\n\nHunter, M.E., Meigs-Friend, G., Ferrante, J.A., Smith, B.J., & Hart, K.M.  2019. Efficacy of eDNA as an early detection indicator for Burmese pythons in the ARM Loxahatchee National Wildlife Refuge in the greater Everglades ecosystem. Ecological Indicators 102 (July): 617-622. DOI: 10.1016/j.ecolind.2019.02.058\n\n\nMazzotti, F.J., Smith, B.J., Squires, M.A., Cherkiss, M.S., Farris, S.C., Hackett, C., Hart, K.M., Briggs-Gonzalez, V., & Brandt, L.A. 2019. Influence of salinity on relative density of American crocodiles (Crocodylus acutus) in Everglades National Park: Implications for restoration of Everglades ecosystems. Ecological Indicators 102 (July): 608-616. DOI: 10.1016/j.ecolind.2019.03.002\n\n\nDenton, M.J., Demopoulos, A.W.J., Baldwin, J.D., Smith, B.J., Hart, K.M. 2019. Stable isotopes enhance our understanding of the foraging ecology of a key estuarine species, the Diamondback Terrapin (Malaclemys terrapin), in the southernmost extant of their range. Estuaries and Coasts 42 (2): 596-611. DOI: 10.1007/s12237-018-0476-6\n\n\nHunter, M.E., Johnson, N.A., Smith, B.J., Davis, M.C., Butterfield, J.S.S., Snow, R.W., & Hart, K.M. 2018. Cytonuclear discordance in the Florida Everglades invasive Burmese python (Python bivittatus) population reveals possible hybridization with the Indian python (P. molurus). Ecology and Evolution 8 (17): 9034-9047. DOI: 10.1002/ece3.4423\n\n\nSmith, B.J., Hart, K.M., Mazzotti, F.J., Basille, M., & Romagosa, C.M. 2018. Evaluating GPS biologging technology for studying spatial ecology of large constricting snakes. Animal Biotelemetry 6: 1. DOI: 10.1186/s40317-018-0145-3\n\n\nBonneau, M., Johnson, F.A., Smith, B.J., Romagosa, C.M., Martin, J., & Mazzotti, F.J. 2017. Optimal control of an invasive species using a reaction-diffusion model and linear programming. Ecosphere 8 (10): e01979. DOI: 10.1002/ecs2.1979\n\n\nJohnson, F.A., Smith, B.J., Bonneau, M., Martin, J., Romagosa, C., Mazzotti, F., Waddle, H., Reed, R.N., Ketterlin Eckles, J., & Vitt, L.J. 2017. Expert elicitation, uncertainty, and the value of information in controlling invasive species. Ecological Economics 137: 83-90. DOI: 10.1016/j.ecolecon.2017.03.004\n\n\nMazzotti, F.J., Cherkiss, M.S., Parry, M., Beauchamp, J, Rochford, M., Smith, B., Hart, K., & Brandt, L.A. 2016. Large reptiles and cold temperatures: Do extreme cold spells set distributional limits for tropical reptiles in Florida? Ecosphere 7 (8): e01439. DOI: 10.1002/ecs2.1439\n\n\nSmith, B.J., Cherkiss, M. S., Hart, K.M., Rochford, M.R., Selby, T. H., Snow, R. W. & Mazzotti, F.J. 2016. Betrayal: radio-tagged Burmese pythons reveal locations of conspecifics in Everglades National Park. Biological Invasions 18 (11): 3239-3250. DOI: 10.1007/s10530-016-1211-5\n\n\nSelby, T.H., Hart, K.M., Fujisaki, I., Smith, B.J., Pollock, C.J., Hillis-Starr, Z., Lundgren, I., & Oli, M.K. 2016. Can you hear me now? Range-testing a submerged passive acoustic receiver array in a Caribbean coral reef habitat. Ecology and Evolution 6 (14): 4823-4835. DOI: 10.1002/ece3.2228\n\n\nHart, K.M., Cherkiss, M.S., Smith, B.J., Mazzotti,F. J., Fujisaki, I., Snow, R.W., & Dorcas, M.E. 2015. Home range, habitat use, and movement patterns of non-native Burmese pythons in Everglades National Park, Florida, USA. Animal Biotelemetry 3: 8. DOI: 10.1186/s40317-015-0022-2\n\n\nHunter, M.E., Oyler-McCance, S.J., Dorazio, R.M., Fike, J., Smith, B.J., Hunter, C.T., III, Reed, R.N., & Hart, K.M. 2015. Environmental DNA (eDNA) sampling improves occurrence and detection estimates of invasive Burmese Pythons. PLOS ONE 10 (4): e0121655. DOI: 10.1371/journal.pone.0121655\n\n\nSmith, B.J., Rochford, M.R., Brien, M., Cherkiss, M.S., Mazzotti, F.J., Snow, R.W., & Hart, K.M. 2015. Largest breeding aggregation of Burmese Pythons (Python bivittatus) Kuhl 1820 (Squamata: Pythonidae) and Implications for Potential Development of a Control Tool. IRCF Reptiles and Amphibians 22 (1): 16-19.\n\n\nPittman, S.E., Hart, K.M., Cherkiss, M.S., Snow, R.W., Fujisaki, I., Smith, B.J., Mazzotti, F.J., & Dorcas, M.E. 2014. Homing of invasive Burmese pythons in South Florida: evidence for map and compass senses in snakes. Biology Letters 10 (3): 20140040. DOI: 10.1098/rsbl.2014.0040\n\n\nKrysko, K.L., Hart, K.M., Smith, B.J., Selby, T.H., Cherkiss, M.S., Coutu, N.T., Reichart, R.M., Nuñez, L.P., Mazzotti, F.J., & Snow, R.W. 2012. Record length, mass, and clutch Size in the nonindigenous Burmese Python, Python bivittatus Kuhl 1820 (Squamata: Pythonidae), in Florida. IRCF Reptiles and Amphibians 19 (4): 267-270."
+  },
+  {
+    "objectID": "research_interests.html",
+    "href": "research_interests.html",
+    "title": "Research Interests",
+    "section": "",
+    "text": "I am a quantitative ecologist with interests including habitat selection and movement ecology, population dynamics and estimation, and community interactions.\nI work on questions that are fundamental to ecology and on questions that are motivated by a direct management application. I am motivated both by basic contributions to ecological knowledge and by a strong interest in addressing pressing fish and wildlife management issues."
+  },
+  {
+    "objectID": "research_interests.html#philosophy",
+    "href": "research_interests.html#philosophy",
+    "title": "Research Interests",
+    "section": "Philosophy",
+    "text": "Philosophy\nI believe that improving our ecological understanding requires approaching ecology from both the theoretical and empirical sides. Scientific goals of description, inference, prediction, and understanding all benefit from combining first-principles logic and deductive reasoning (the theory side) with data and inductive reasoning (the empirical side).\nTheory is no less important in solving pressing applied problems – in that case, arriving at the truth (rather than identifying spurious correlations) is more important in the “real world” than it is for basic scientific questions. I lean heavily on the hypothetico-deductive method in all that I do.\nMy approach is question-based, and my goal is to choose the quantitative approach that provides the most rigorous answer to a question, given the fundamental limitations.\nI will try to summarize my philosophy as a scientist with a few quotes I often repeat:\n\n“All models are wrong, but some are useful.” (usually attributed to George Box)\n\nThere are no models that are objectively “right.” Deciding on a particular model (mathematical, statistical, graphical, verbal, conceptual, or other) involves trade-offs, and each modeling decision comes with costs and benefits.\n\n“There’s no such thing as a free lunch.” (popularized by Milton Friedman)\n\nThis follows from the idea of trade-offs I mentioned above. Many new statistical approaches build on simpler models with a new feature. It is important to understand that these new features cost something. That new bells-and-whistles will make your models more useful is not guaranteed."
+  },
+  {
+    "objectID": "research_interests.html#habitat-selection",
+    "href": "research_interests.html#habitat-selection",
+    "title": "Research Interests",
+    "section": "Habitat Selection",
+    "text": "Habitat Selection\nHabitat selection is the mechanism that results in non-random space use by organisms. All organisms select habitat, either through movement (which may only occur during one life stage) or through demographic filtering (and – often – both). I am interested in habitat selection both from the perspective of individual behavior and species distribution.\nHabitat selection is more than just the land cover type where an organism is found. Closely related to the Hutchinsonian niche, habitat can be quantified in n-dimensional space, where the n-dimensions might be any number of resources, risks, or conditions that the organism evolved to deal with.\nHow organisms use space is critical to understanding the adaptive value of traits, their effects on population dynamics, and the combined effect of traits and population sizes on community interactions. Habitat selection studies are important in both basic and applied research. For example, my work on density-dependent habitat selection or on risk-taking with age are important contributions to fundamental ecological understanding. On the other hand, my work on Burmese python “scout snakes” has become a critical management tool for a damaging invasive species, and understanding the habitats in which pythons form breeding aggregations was a key part of that.\nMy work on habitat selection has had many different objectives, including understanding predator-prey dynamics, population distribution, and informing management. Another key part of my research has focused on developing and sharing statistical methods for studying habitat selection. Some of my work has spilled into other fields like human recreation, human disturbance, and macroecology. As a complement to habitat selection studies, I have done some work investigating how well tracking technology performs in providing the data we expect.\n\nPredator-Prey Dynamics\nMechanistic habitat selection studies have, “at least one other fascinating job: discerning – without surgery – what sort of information animals carry about in their brains,” (Rosenzweig and Abramsky 1997). One important extension of this has been in research on predator-prey dynamics, particularly discerning how prey perceive and respond to predation risk. Some of the work in this area has become known by the popular “landscape of fear” moniker (Laundré et al. 2001).\nMy PhD dissertation focused on the demographic consequences for prey dealing with predation risk, i.e., the nonconsumptive effects (NCEs) of predation risk. While terminology is confusing (Peacor et al. 2020), NCEs occur when the costly risk-induced trait responses have negative effects on individual vital rates or population growth (\\(\\lambda\\)). I worked on elk in northern Yellowstone, which deal with predation risk from wolves and cougars during the winter. In this system, research at the population-level has provided some evidence for an NCE (Creel et al. 2007), but subsequent work disagreed (e.g., Middleton et al. 2013, Proffitt et al. 2014, Kohl et al. 2018). It appears the devil is in the details, and my approach during my PhD was to embrace the complexity. My goal was to mechanistically study each step of the NCE from the predation risk, to the prey’s response, to the demographic outcomes. In this system, the proposed mechanism for an NCE is the “predator-sensitive-food hypothesis,” (Creel et al. 2009), which proposes that wolves effect elk foraging and habitat selection, thereby reducing elk body condition and reproductive rates. Therefore, I set out to link predation risk with elk habitat selection and reproduction.\nEssential to this is accounting for other potential confounding factors that could impact elk habitat selection and population dynamics. Habitat selection is density-dependent, and while this is broadly recognized, it is almost never measured. However, the density of elk in northern Yellowstone has changed dramatically since before wolf reintroduction due to a variety of factors. It is therefore critical to understand the role of density-dependence in altering the food-safety trade-off. I showed that changing population density does, indeed, shift the balance of the trade-off from favoring food at high density to favoring safety at low density. Not only that, but the shift results in a change in the distribution of the population across the landscape (Smith et al. 2023).\nRisk effects, like habitat selection, are highly context dependent. Age is known to be an important variable affecting predator-prey dynamics, but most of the research on risk effects has focused on ontogeny – young animals maturing into relatively invulnerable adults. Elk in northern Yellowstone have long maximum life spans (25+ years), and after their prime years, they have lower survival and reproductive rates. In particular, they become much more vulnerable to wolf predation (because wolves single out vulnerable individuals), but not much more vulnerable to cougar predation (because cougars ambush elk when possible). Therefore, aging elk should be expected to respond to predation risk differently depending on the predator. We developed a graphical model reflecting this system, which showed that elk should be expected to take fewer risks with wolves as they age, but this effect should be near zero or even opposite for cougars. We built complex integrated step selection functions (iSSFs) to quantify risk taking, and we showed that elk, indeed, change their risk-taking behavior as expected (Smith et al. in revision). This work shows that prey-species life history and predator hunting mode are both determinants of risk-taking behavior. I am keenly interested in further exploring the links between life history strategy and predation risk.\nFinally, I put the pieces together to estimate the nonconsumptive effect. Using integrated step selection analysis (iSSA), I quantified individual elk risk avoidance and linked it to an individual fitness outcome: parturition rate. I showed that an NCE likely occurs in this system, but that it was weak, suggesting it has not been a main driver of elk population dynamics in the last few decades (Smith et al. in prep).\n\n\nPopulation Distribution\nHabitat selection is a hierarchical process that occurs across scales (Johnson 1980). One important goal of habitat selection studies is to estimate population distribution (second-order selection sensu Johnson 1980).\nI’ve worked on projects like this for many species and using many different tracking technologies and statistical approaches. For example, I’ve worked on estimating the distribution of juvenile sea turtles at small scales using passive acoustic tracking (Selby et al. 2019, Griffin et al. 2020) and the distribution of adult sea turtles at large scales using Argos satellite tracking (Hart et al. 2020). I’ve worked on data from aerial surveys of a single elk herd (Smith et al. 2023) or from GPS-tracked pronghorn across an entire state (Winter et al. 2024). I’ve worked on birds that occur in isolated patches at the periphery of their range (Landry et al. 2026).\nIn addition to tracking individuals, I’ve also used environmental DNA (eDNA) to look at species occurrence across space. I contributed to developing eDNA to detect invasive Burmese pythons in the wild (Hunter et al. 2015) and then led the field work to apply it in a new management area to detect an incipient population (Hunter et al. 2019).\nSome of these applications relate to basic science, but others have clear management implications.\n\n\nManagement\nI’ve worked on a number of habitat-selection studies with clear management implications.\nIn evaluating the use of “scout snakes” as a management tool, we found that Burmese pythons formed breeding aggregations disproportionately in lowland forest, a habitat type associated with tree islands in Everglades National Park (Smith et al. 2016).\nA main goal of Everglades Restoration is to “get the water right.” Lack of freshwater flow has increased the salinity of Florida Bay, which is thought to have had adverse effects on many species, including the federally threatened American crocodile. By creating dynamic salinity habitat layers for Florida Bay with a daily resolution, we showed that crocodiles select for low salinities (Mazzotti et al. 2019).\nProtected areas are a core conservation strategy in both terrestrial and marine systems, but evaluating the effectiveness of protected areas is difficult. We evaluated the effectiveness of marine protected areas (MPAs) for three species of sea turtle: loggerhead (Caretta caretta), green (Chelonia mydas), and hawksbill (Eretmochelys imbricata). We combined behavioral state classification with step selection functions, and we showed that turtles did select for existing MPAs (Roberts and Smith et al. 2021; co-first-authors).\nIndividual translocation is also an important conservation tool. Many conservation translocations fail, often because individuals try to leave the release area. Combining behavioral state classification with a time-varying step selection function, we examined the transition from exploration to exploitation in Greater Sage-grouse (Centrocercus urophasianus). We were able to include a key covariate – brood status – in the transition, thus demonstrating that hens with broods were more likely to remain resident in the recovery zone (Picardi et al. 2021).\n\n\nStatistical Methods\nAs a quantitative ecologist, I try to choose the best available tools to answer a particular question. In the particular case of habitat selection, some of the most popular existing tools (resource- and step-selection functions; RSFs and SSFs), are terribly misunderstood. In other cases, a new tool is needed to address important questions.\nI worked on a project with John Fieberg and others writing a “how-to” guide for interpreting RSFs and SSFs (Fieberg et al. 2021). The main motivation in writing the paper was that these models are so misunderstood by practitioners. Much of that misunderstanding stems from the fact that we can use (conditional) logistic regression as a fitting “trick” to easily estimate the parameters of these models; the confusion happens when practitioners assume that these models are (conditional) logistic regressions. Furthermore, the trick only works if certain conditions are met (otherwise, parameter estimates are biased and imprecise). In addition to my contributions to the main text, I led the writing of Appendix B: SSF Examples, which demonstrates the concepts in the main text in R using an example dataset.\nA key challenge in understanding how organisms use space is imperfect detection: target organisms might be in a place even if our field methods fail to detect them. There are decades of literature and methods in population ecology on dealing with imperfect detection, but the issue is often ignored in habitat modeling. In many circumstances, imperfect detection may be negligible, but I have worked in a few systems where it became important to account for.\nMany marine species are tracking used passive acoustic tags; acoustic signals travel better underwater than electromagnetic signals, but they are also more prone to being altered or blocked. I worked on a project where we were interested in habitat use by juvenile sea turtles at Buck Island Reef National Monument, off the coast of St. Croix, US Virgin Islands. There is a collaborative array of passive acoustic receivers there, used by different research groups to track various species of bony fish, sharks, conch, and turtles. All users of the array needed to understand how habitat and distance affected detection of passive acoustic signals. We designed a detailed range testing study and then used spatial modeling to map detection based on habitat and other key covariates (Selby et al. 2016).\nImperfect detection is often less of an issue with GPS technology, but not always. I worked on invasive Burmese pythons in the Florida Everglades for nearly a decade. Snakes are typically tracked with VHF radio telemetry, but I was interested in using GPS to study python hourly movements. However, our field results showed our GPS tags failed to acquire location fixes for many days in a row (possibly hundreds of consecutive failed fixes). I designed a detailed field experiment, placing the GPS tags in model pythons and deploying them at different vegatation densities. I showed that GPS performance was limited not just by vegetation density, but by the time pythons spend underground and underwater (Smith et al. 2018).\nMany animals with parental care exhibit central-place foraging while they are raising their offspring, repeatedly returning to their nest or den site to feed their young. This pattern can be detected in GPS data, providing an estimate of reproductive success – if the parent continues making returns for a duration long enough to raise an offspring, it is reasonable in some species to conclude the reproductive attempt was successful. In some cases, visits to the nest or den decrease in frequency and duration as the offspring age. This increases the chances that GPS fixes at a given fix rate will miss these important feeding events, thus introducing an element of imperfect detection to the timeseries of returns. We addressed this problem by treating the timeseries of returns as a Cormack-Jolly-Seber model used to estimate survival from capture-mark-recapture data, developed a Bayesian hierarchical formulation of the model, and created an R package (nestR) to implement the method (Picardi et al. 2020).\nStep-selection functions (SSFs) describe movement and habitat selection and are equivalent to a biased, correlated random walk (BCRW). They have been widely used for inference about the drivers of the step process, but there is increasing interest in using them for prediction. This involves scaling up the movement process to understand transient or steady-state utilization distributions. One way to do this is via simulation, and I worked on a project developing functions to simulate from a fitted SSF in the R package amt (Signer et al. 2024). While these simulations provide a flexible and general approach to this problem, they can be computationally intensive and time consuming. In the context of landscape connectivity, we recently showed that spatially absorbing Markov chain (SAMC) models can be re-parameterized to accommodate BCRWs and thus linked to SSFs. The SAMC approach recovers the same expected value as individual simulations, but in some cases was orders of magnitude faster (Fletcher et al. 2026).\nScaling-up from individual models is of interest not just with SSFs, but also with RSFs. Although we know habitat selection is highly context dependent, we still collect large amounts of data on individual space use and try to use it to forecast distribution on large spatial scales. We reviewed the conceptual challenges and addressed some of the problems with model transferability in a case study with pronghorn in Utah (Winter et al. 2024).\nScaling-up is also difficult when the process governing movement is nonstationary. Most SSFs assume habitat selection strengths are constant, even though SSFs can easily incorporate temporal dynamics.Recent work (Klappstein et al. 2024) showed how to fit step selection functions (SSFs) using generalized additive models (GAMs). I was interested in the case where selection strengths vary seasonally, a case where most practitioners would fit separate seasonal models. I instead used GAMs to estimate the seasonal changes as smooth functions, using elk in northern Utah as a case study (Smith et al. in prep).\n\n\nOther Applications\nI’ve applied habitat selection analysis in other studies. We used resource-selection functions to look at space use by human recreators in four parks in Orange County, California (Van Deursen et al. 2024). We looked at how a rapid decrease in human activity associated with COVID-19 “Anthropause” affected space use by three species of gull (Patchet et al. 2025). We used step-selection functions to look at macroecological patterns of movement across terrestrial mammal species and found that habitat selection was highly variable and context-dependent (Franke et al. 2026).\n\n\nTracking Technology\nAs a complement to understanding habitat selection, I’ve also worked on projects evaluating the tracking technology itself.\nGPS tracking has been revolutionary for our understanding of animal habitat selection and movement, but the technology has almost never been used to track snakes. After observing poor performance in GPS tags for Burmese pythons, I did a detailed investigation looking at why, and I found that not only did dense vegetation reduce the fix success, but the time pythons spend underground and underwater further exacerbates the problem (Smith et al. 2018).\nPassive or active acoustic tracking is to marine systems what VHF tracking is in terrestrial systems. In systems where GPS or other satellite based telemetry systems are prohibitively expensive or don’t work well, acoustic tracking is still the main technology. For example, adult sea turtles that migrate hundreds of kilometers are typically tracked with satellite telemetry, but juveniles typically stay resident in small areas, ideal for tracking with an array of passive acoustic receivers. However, if tag retention is poor, the resulting dataset often falls short of the study design. I showed that acoustic tag retention differs markedly between juvenile hawksbill and green turtles (Smith et al. 2019), likely because of differences in the morphology and physiology of the marginal scutes where the tags are attached.\nSimilarly, satellite tags attached to adult sea turtles function for variable durations. The tags have a finite battery life, can be affected by fouling or antenna breakage, or simply fall off. Using a long-term tracking dataset, we identified these the potential sources of failure and quantified their probability of occurrence over time (Hart, Guzy, and Smith 2021)."
+  },
+  {
+    "objectID": "research_interests.html#population-dynamics",
+    "href": "research_interests.html#population-dynamics",
+    "title": "Research Interests",
+    "section": "Population Dynamics",
+    "text": "Population Dynamics\nPopulation ecology forms the backbone of our management and understanding of ecological dynamics. We manage populations, whether they are invasive or endangered. Population abundance (or better yet, density) are key state variables in almost all models of ecological interaction. Estimating populations and how they change over time is a key focus in a lot of my work.\nManaging established invasive species typically requires some understanding of population dynamics. Our understanding of Burmese python population dynamics has been hampered by extremely low detection probabilities and management concerns (Guzy et al. 2023). However, for Argentine Black and White Tegus, an invasive lizard, detection probabilities are much higher and trapping is a viable management tool. I worked on the quantitative support team for a structured decision making workshop on tegus in south Florida. We used expert elicitation to build a structured population model, and we showed that even with great uncertainty, we could identify an optimal management strategy (Johnson et al. 2017). We took what we knew about population growth rates (and the uncertainty) and coupled it with a reaction-diffusion model to understand the population spread; this allowed us to investigate optimal spatial configuration of trapping effort (Bonneau et al. 2017).\nManaging imperiled species also requires an understanding of population dynamics. We looked into how threatened American crocodile abundance changes with salinity, while accounting for imperfect detection using a hierarchical N-mixture model (Mazzotti et al. 2019). We observed a huge decline in mangrove diamondback terrapins in Everglades National Park after decades of increase. We only observed adults in the population, but we were able to use a simulation approach, based on a structured population model and imperfect detection, to show that it was unlikely the decline was related to other age classes or extreme weather (Guzy et al. 2025). This species is commonly collected for the pet trade, and our model suggested poaching as a likely explanation for the sudden decline."
+  },
+  {
+    "objectID": "research_interests.html#community-ecology",
+    "href": "research_interests.html#community-ecology",
+    "title": "Research Interests",
+    "section": "Community Ecology",
+    "text": "Community Ecology\nCommunity ecology is perhaps the heart of ecology, from pairwise species interactions to food webs and biodiversity. I am particularly interested in how community ecology plays out in space and ultimately affects species coexistence.\nMy work on how habitat selection influences predator-prey dynamics is certainly applicable here (Smith et al. 2023, Smith et al. in revision, Smith et al. in prep). I’ve contributed to other work on competition and predation in northern Yellowstone (Rabe et al. 2025). I’ve also worked on the Burmese python diet (synthesized in Guzy et al. 2023).\nI’ve worked on a number of projects using stable isotope analysis to look at trophic dynamics and food webs. My work here has spanned a diversity of systems, from Burmese pythons (Smith 2016), to sea turtles (Roche et al. 2021) and diamondback terrapins (Denton et al. 2019), to deep-sea chemosynthetic mussels (Demopoulos et al. 2019) and benthic macroinvertebrates (Demopoulos et al. 2024)."
+  },
+  {
+    "objectID": "teaching/evr3400.html",
+    "href": "teaching/evr3400.html",
+    "title": "EVR 3400: Wildlife Ecology",
+    "section": "",
+    "text": "I taught EVR 3400: Wildlife Ecology at Broward College in Fall 2018.\nThis was an elective course for environmental science students."
+  },
+  {
+    "objectID": "teaching/evr3400.html#teaching-history",
+    "href": "teaching/evr3400.html#teaching-history",
+    "title": "EVR 3400: Wildlife Ecology",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nFall 2018"
+  },
+  {
+    "objectID": "teaching/soe441.html",
+    "href": "teaching/soe441.html",
+    "title": "SOE 441: Population Ecology",
+    "section": "",
+    "text": "I will teach SOE 441: Population Ecology at Washington State University in Spring 2027."
+  },
+  {
+    "objectID": "teaching/soe441.html#teaching-history",
+    "href": "teaching/soe441.html#teaching-history",
+    "title": "SOE 441: Population Ecology",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nSpring 2027"
+  },
+  {
+    "objectID": "teaching/soe441.html#description",
+    "href": "teaching/soe441.html#description",
+    "title": "SOE 441: Population Ecology",
+    "section": "Description",
+    "text": "Description\nDescription coming."
+  },
+  {
+    "objectID": "teaching/wlf2200.html",
+    "href": "teaching/wlf2200.html",
+    "title": "WLF 2200: Principles of Ecology",
+    "section": "",
+    "text": "I have been teaching WLF 2200: Principles of Ecology at the University of Idaho since 2024."
+  },
+  {
+    "objectID": "teaching/wlf2200.html#teaching-history",
+    "href": "teaching/wlf2200.html#teaching-history",
+    "title": "WLF 2200: Principles of Ecology",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nFall 2024\nFall 2025\nFall 2026"
+  },
+  {
+    "objectID": "teaching/wlf2200.html#course-description",
+    "href": "teaching/wlf2200.html#course-description",
+    "title": "WLF 2200: Principles of Ecology",
+    "section": "Course Description",
+    "text": "Course Description\nThis course is a comprehensive introduction to ecology. Students will be introduced to the types of questions asked by ecologists, the fundamental concepts and theories that guide ecological inquiry, and the methods that are used to answer ecological questions. Emphasis will be paid to population, community, and ecosystem processes and how these processes are affected by humans. We will consider examples using both animals and plants in terrestrial, aquatic, and marine systems."
+  },
+  {
+    "objectID": "teaching/wlf2200.html#objectives",
+    "href": "teaching/wlf2200.html#objectives",
+    "title": "WLF 2200: Principles of Ecology",
+    "section": "Objectives",
+    "text": "Objectives\n\nGain an understanding of basic ecological principles relating primarily to individuals (e.g. physiological ecology), populations (e.g. population structure, growth and regulation), communities (e.g. structure and dynamics) and ecosystems (e.g. mass transfers of energy and nutrients) in the context of biotic and abiotic environments.\nDevelop the ability to interpret and explain scientific (ecological) datasets and results.\nFacilitate the ability to apply scientific reasoning to investigate ecological questions and enhance critical thinking and written and oral communication skills.\nDevelop awareness of human impacts and the decision-making process associated with positive and negative feedbacks to ecosystem health.\nIncrease knowledge about how global change is affecting ecological process and function."
+  },
+  {
+    "objectID": "teaching/wlf5450.html",
+    "href": "teaching/wlf5450.html",
+    "title": "WLF 5450: Wildlife Habitat Ecology",
+    "section": "",
+    "text": "I taught WLF 5450: Wildlife Habitat Ecology at the University of Idaho in Spring 2026. I co-taught the course with Dr. Janet Rachlow, and I primarily ran an optional 1-credit section focused on quantitative methods."
+  },
+  {
+    "objectID": "teaching/wlf5450.html#teaching-history",
+    "href": "teaching/wlf5450.html#teaching-history",
+    "title": "WLF 5450: Wildlife Habitat Ecology",
+    "section": "Teaching History",
+    "text": "Teaching History\n\nSpring 2026"
+  },
+  {
+    "objectID": "teaching/wlf5450.html#description",
+    "href": "teaching/wlf5450.html#description",
+    "title": "WLF 5450: Wildlife Habitat Ecology",
+    "section": "Description",
+    "text": "Description\nUnderstanding how animals relate to the environment is a fundamental ecological phenomenon that shapes species distributions, abundances, and interactions. An understanding of wildlife – habitat relationships also is necessary to evaluate ways to manage or restore habitats. In this course, we will explore the concept of habitat, biotic and abiotic factors that influence habitat relationships, and how researchers quantify relationships between animals and their habitats."
+  },
+  {
+    "objectID": "teaching/wlf5450.html#objectives",
+    "href": "teaching/wlf5450.html#objectives",
+    "title": "WLF 5450: Wildlife Habitat Ecology",
+    "section": "Objectives",
+    "text": "Objectives\n\nGaining a familiarity with the foundational concepts in habitat ecology\nExploring ecological and functional processes as they relate to wildlife-habitat relationships;\nUnderstanding how animals choose habitats and why\nImproving knowledge about study design and analysis of resource selection data"
+  },
+  {
+    "objectID": "teaching_courses.html",
+    "href": "teaching_courses.html",
+    "title": "Teaching: Curricular Courses",
+    "section": "",
+    "text": "I am currently a lecturer at the University of Idaho and at Washington State University.\n\n\n\n\n\nWLF 2200: Principles of Ecology\nNR 3210/3220: Field Ecology (Semester in the Wild)\nBCB 3700: Communication and Management of Scientific Data\nBCB 4200/5200: Foundations of Data Visualization\n\n\n\n\n\nSOE 441: Population Ecology"
+  },
+  {
+    "objectID": "teaching_courses.html#current-teaching",
+    "href": "teaching_courses.html#current-teaching",
+    "title": "Teaching: Curricular Courses",
+    "section": "",
+    "text": "I am currently a lecturer at the University of Idaho and at Washington State University.\n\n\n\n\n\nWLF 2200: Principles of Ecology\nNR 3210/3220: Field Ecology (Semester in the Wild)\nBCB 3700: Communication and Management of Scientific Data\nBCB 4200/5200: Foundations of Data Visualization\n\n\n\n\n\nSOE 441: Population Ecology"
+  },
+  {
+    "objectID": "teaching_courses.html#past-teaching",
+    "href": "teaching_courses.html#past-teaching",
+    "title": "Teaching: Curricular Courses",
+    "section": "Past Teaching",
+    "text": "Past Teaching\n\nPast Curricular Courses\nI have taught these courses in the past.\n\nUniversity of Idaho\n\nWLF 5450: Wildlife Habitat Ecology (Spring 2026)\n\n\n\nWashington State University\n\nSOE 446: Wildlife Habitat Ecology (Spring 2026)\n\n\n\nBroward College\n\nEVR 3400: Wildlife Ecology (Fall 2018)\n\n\n\n\nTeaching Assistant\nI was lucky to have research assistantships for both my MS and PhD. But because I am passionate about teaching, I volunteered as a teaching assistant during both degrees.\n\nUtah State University\n\nWILD 6900: Space-use Ecology (Spring 2020 & 2021)\n\n\n\nUniversity of Florida\n\nWIS 4945: Wildlife Techniques (Fall 2014)"
   }
 ]
