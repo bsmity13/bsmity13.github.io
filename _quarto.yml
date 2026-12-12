@@ -39,7 +39,7 @@ website:
     center: "A [Quarto Website](https://quarto.org/docs/websites) designed by Brian J. Smith ([credits](/credits.qmd))"
     right:  
       - icon: github
-        href: https://github.com/bsmity13.github.io
+        href: https://github.com/bsmity13/bsmity13.github.io
         target: _blank
 
 format:
