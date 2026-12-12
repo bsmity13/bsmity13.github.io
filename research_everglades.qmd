@@ -85,7 +85,7 @@ In 2018, the [USGS Greater Everglades Priority Ecosystem Sciences Program](https
 
 ### Other Python Projects
 
-I worked on handfuls of other projects related to Burmese pythons. For example, we showed cytonuclear discordance in wild Burmese pythons, possibly suggesting hybridization with Indian pythons either in the pet trade or in the Everglades ([Hunter et al. 2018]()). I worked on piloting accelerometers for understanding fine-scale behaviors in Burmese pythons ([Whitney et al. 2021]()). 
+I worked on handfuls of other projects related to Burmese pythons. For example, we showed cytonuclear discordance in wild Burmese pythons, possibly suggesting hybridization with Indian pythons either in the pet trade or in the Everglades ([Hunter et al. 2018](https://doi.org/10.1002/ece3.4423)). I worked on piloting accelerometers for understanding fine-scale behaviors in Burmese pythons ([Whitney et al. 2021](https://doi.org/10.1186/s40317-020-00227-7)). 
 
 I remain interested in Burmese python ecology and management.
 
