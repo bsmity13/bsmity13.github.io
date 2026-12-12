@@ -25,7 +25,7 @@ I worked extensively on Burmese python spatial ecology. I led the publications d
 :::
 
 ::: {#second-column}
-![Brian with a large python on the cover of *The Wildlife Professional*](/img/BJS_wildlife_prof.jpg){.lightbox}\
+![Brian and others with a large python on the cover of *The Wildlife Professional* Summer 2012 issue.](/img/BJS_wildlife_prof.jpg){.lightbox}
 :::
 
 ::::
@@ -47,7 +47,7 @@ Using the "scout snake" technique, we captured an adult female that at the time 
 
 ::: {#first-column}
 
-![Brian with a handful of python hatchlings.](/img/BJS_hatchlings.jpg){.lightbox}\
+![Brian with a handful of python hatchlings removed from Everglades National Park.](/img/BJS_hatchlings.jpg){.lightbox}
 
 :::
 
@@ -115,7 +115,7 @@ We published a paper looking at the influence of salinity on American crocodile 
 
 ::: {#second-column}
 
-![Brian with a handful of American crocodiles hatchlings.](/img/BJS_croc_hatchlings.jpg){.lightbox}\
+![Brian with a handful of American crocodile hatchlings. These animals were handled as part of a long-term mark-recapture study.](/img/BJS_croc_hatchlings.jpg){.lightbox}
 
 :::
 
