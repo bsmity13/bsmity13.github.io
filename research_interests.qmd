@@ -32,7 +32,7 @@ How organisms use space is critical to understanding the adaptive value of trait
 
 My work on habitat selection has had many different objectives, including understanding [predator-prey dynamics](#predator-prey-dynamics), [population distribution](#population-distribution), and [informing management](#management). Another key part of my research has focused on developing and sharing [statistical methods](#statistical-methods) for studying habitat selection. Some of my work has spilled into [other fields](#other-applications) like human recreation, human disturbance, and macroecology. As a complement to habitat selection studies, I have done some work investigating how well [tracking technology](#tracking-technology) performs in providing the data we expect.
 
-### Predator-Prey Dynamics
+### Habitat Selection: Predator-Prey Dynamics
 
 <details>
 <summary>Click to expand section</summary>
@@ -49,7 +49,7 @@ Finally, I put the pieces together to estimate the nonconsumptive effect. Using 
 
 </details>
 
-### Population Distribution
+### Habitat Selection: Population Distribution
 
 <details>
 <summary>Click to expand section</summary>
@@ -64,7 +64,7 @@ Some of these applications relate to basic science, but others have clear manage
 
 </details>
 
-### Management
+### Habitat Selection: Management
 
 <details>
 <summary>Click to expand section</summary>
@@ -81,7 +81,7 @@ Individual translocation is also an important conservation tool. Many conservati
 
 </details>
 
-### Statistical Methods
+### Habitat Selection: Statistical Methods
 
 <details>
 <summary>Click to expand section</summary>
@@ -106,7 +106,7 @@ Scaling-up is also difficult when the process governing movement is nonstationar
 
 </details>
 
-### Other Applications
+### Habitat Selection: Other Applications
 
 <details>
 <summary>Click to expand section</summary>
@@ -115,7 +115,7 @@ I've applied habitat selection analysis in other studies. We used resource-selec
 
 </details>
 
-### Tracking Technology
+### Habitat Selection: Tracking Technology
 
 <details>
 <summary>Click to expand section</summary>
