@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - CNAME
   
 execute:
   cache: true
@@ -35,7 +37,7 @@ website:
         text: Blog
         
   page-footer: 
-    left: "[Brian J. Smith](https://bsmity13.github.io/) &copy; <script>document.write(new Date().getFullYear())</script>" 
+    left: "[Brian J. Smith](https://ecosmith.org/) &copy; <script>document.write(new Date().getFullYear())</script>" 
     center: "A [Quarto Website](https://quarto.org/docs/websites) designed by Brian J. Smith ([credits](/credits.qmd))"
     right:  
       - icon: github
@@ -57,6 +59,6 @@ filters:
   
 repo-url: https://github.com/bsmity13/bsmity13.github.io
 
-site-url: "https://bsmity13.github.io/"
+site-url: "https://ecosmith.org/"
 
 
