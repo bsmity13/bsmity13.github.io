@@ -1,8 +1,8 @@
 ---
-title: "WLF 3700: Communication and Management of Scientific Data"
+title: "WLF 3700: Management and Communication of Scientific Data"
 ---
 
-I will teach WLF 3700: *Communication and Management of Scientific Data* at the University of Idaho in Spring 2027.
+I will teach WLF 3700: *Management and Communication of Scientific Data* at the University of Idaho in Spring 2027.
 
 ## Teaching History
 
