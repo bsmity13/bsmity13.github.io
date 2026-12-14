@@ -452,7 +452,7 @@
     "href": "pubs.html#publication-highlights",
     "title": "Publications",
     "section": "Publication Highlights",
-    "text": "Publication Highlights\n\n\n\n\n\n\n\n\n\n\nSeasonal SSF with GAM\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nDec 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk NCE\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk Risk Taking with Age\n\n\nSmith et al. in revision. Ecology Letters.\n\n\n\nBrian J. Smith\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk DDHS\n\n\nSmith et al. 2023. Ecology Letters.\n\n\n\nBrian J. Smith\n\n\nDec 26, 2022\n\n\n\n\n\n\n\n\n\n\n\n\n\nRSF/SSF Interpretation\n\n\nFieberg et al. 2021. Journal of Animal Ecology.\n\n\n\nBrian J. Smith\n\n\nFeb 14, 2021\n\n\n\n\n\n\n\n\n\n\n\n\n\nPython Betrayal\n\n\nSmith et al. 2016. Biological Invasions.\n\n\n\nBrian J. Smith\n\n\nJul 5, 2016\n\n\n\n\n\n\nNo matching items"
+    "text": "Publication Highlights\n\n\n\n\n\n\n\n\n\n\nSeasonal SSF with GAM\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nDec 9, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk NCE\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk Risk Taking with Age\n\n\nSmith et al. in revision. Ecology Letters.\n\n\n\nBrian J. Smith\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nBurmese Python Isotopic Niche\n\n\nSmith et al. in prep.\n\n\n\nBrian J. Smith\n\n\nJul 10, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nElk DDHS\n\n\nSmith et al. 2023. Ecology Letters.\n\n\n\nBrian J. Smith\n\n\nDec 26, 2022\n\n\n\n\n\n\n\n\n\n\n\n\n\nRSF/SSF Interpretation\n\n\nFieberg et al. 2021. Journal of Animal Ecology.\n\n\n\nBrian J. Smith\n\n\nFeb 14, 2021\n\n\n\n\n\n\n\n\n\n\n\n\n\nPython Betrayal\n\n\nSmith et al. 2016. Biological Invasions.\n\n\n\nBrian J. Smith\n\n\nJul 5, 2016\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "pubs.html#full-publication-list",
@@ -607,5 +607,33 @@
     "title": "Teaching: Curricular Courses",
     "section": "Past Teaching",
     "text": "Past Teaching\n\nPast Curricular Courses\nI have taught these courses in the past.\n\nUniversity of Idaho\n\nWLF 5450: Wildlife Habitat Ecology (Spring 2026)\n\n\n\nWashington State University\n\nSOE 446: Wildlife Habitat Ecology (Spring 2026)\n\n\n\nBroward College\n\nEVR 3400: Wildlife Ecology (Fall 2018)\n\n\n\n\nTeaching Assistant\nI was lucky to have research assistantships for both my MS and PhD. But because I am passionate about teaching, I volunteered as a teaching assistant during both degrees.\n\nUtah State University\n\nWILD 6900: Space-use Ecology (Spring 2020 & 2021)\n\n\n\nUniversity of Florida\n\nWIS 4945: Wildlife Techniques (Fall 2014)"
+  },
+  {
+    "objectID": "pubs/smith_etal_isotopic-niche.html",
+    "href": "pubs/smith_etal_isotopic-niche.html",
+    "title": "Burmese Python Isotopic Niche",
+    "section": "",
+    "text": "Burmese python standard ellipses on a carbon and nitrogen biplot. Standard ellipses are the bivariate equivalent of a standard deviation, and they reflect both the variance in the measured isotope ratios and the covariance between the two isotopes (with their tilt). Square points show the centroid of each ellipse. Some regions show considerable overlap with others, whereas region 3 and region 6 do not overlap at all, illustrating the plasticity of the Burmese python’s isotopic niche.\n“Stable isotope analysis shows dietary and habitat generalism in a damaging invasive predator”\nin prep. Target journal: Ecology and Evolution\nTBD"
+  },
+  {
+    "objectID": "pubs/smith_etal_isotopic-niche.html#quick-summary",
+    "href": "pubs/smith_etal_isotopic-niche.html#quick-summary",
+    "title": "Burmese Python Isotopic Niche",
+    "section": "Quick Summary",
+    "text": "Quick Summary\nBurmese pythons are broad dietary generalists and have had profound negative effects on native species in the Greater Everglades Ecosystem. We estimated the isotopic niche of Burmese pythons from across the system, and we showed that these generalists have both large and plastic isotopic niches, likely driven by both diet and habitat flexibility."
+  },
+  {
+    "objectID": "pubs/smith_etal_isotopic-niche.html#abstract",
+    "href": "pubs/smith_etal_isotopic-niche.html#abstract",
+    "title": "Burmese Python Isotopic Niche",
+    "section": "Abstract",
+    "text": "Abstract\nInvasive predators have greater effects on native prey populations when they have high dietary and habitat niche breadth. Measuring niche breadth has been historically difficult, but the isotopic niche – closely related to the Hutchinsonian ecological niche – provides a way forward. The Burmese python (Python bivittatus) is a successful invasive predator in southern Florida, USA, and they have negatively affected many native species in the Greater Everglades Ecosystem. We quantified the python’s isotopic niche across the landscape to understand the size of their ecological niche and how much that niche breadth was driven by diet and/or habitat. To objectively define niche size, we conducted a literature review to quantify the distribution of published isotopic niche sizes. We found that overall python niche breadth was indeed large, in the 96th percentile of literature values. Although there was low isotopic niche overlap among sampled regions (mean = 27.8%), pythons from all regions had large niches, likely driven by both diet and habitat. These findings corroborate and extend previous research on the diet and habitat use of invasive Burmese pythons, and our results indicate that isotopic niches may be an effective tool for predicting potential impacts of nonnative predators."
+  },
+  {
+    "objectID": "pubs/smith_etal_isotopic-niche.html#data-and-code",
+    "href": "pubs/smith_etal_isotopic-niche.html#data-and-code",
+    "title": "Burmese Python Isotopic Niche",
+    "section": "Data and Code",
+    "text": "Data and Code\nData and code will be published via USGS ScienceBase with the manuscript (currently in preparation)."
   }
 ]

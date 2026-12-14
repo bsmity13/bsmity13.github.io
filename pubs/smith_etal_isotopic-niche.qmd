@@ -1,0 +1,29 @@
+---
+title: "Burmese Python Isotopic Niche" 
+image: "/img/iso_niche_sm.jpg"
+author: "Brian J. Smith"
+description: "Smith et al. **in prep**."
+date: "2025-07-10"
+categories: [pubs] 
+default-image-extension: ""
+---
+
+![Burmese python standard ellipses on a carbon and nitrogen biplot. Standard ellipses are the bivariate equivalent of a standard deviation, and they reflect both the variance in the measured isotope ratios and the covariance between the two isotopes (with their tilt). Square points show the centroid of each ellipse. Some regions show considerable overlap with others, whereas region 3 and region 6 do not overlap at all, illustrating the plasticity of the Burmese python’s isotopic niche.]({{< meta image >}}){width=80% fig-align="center"}
+
+"Stable isotope analysis shows dietary and habitat generalism in a damaging invasive predator"
+
+**in prep**. Target journal: *Ecology and Evolution*
+
+[TBD](){.btn .btn-outline-primary .btn-lg}
+
+## Quick Summary
+
+Burmese pythons are broad dietary generalists and have had profound negative effects on native species in the Greater Everglades Ecosystem. We estimated the isotopic niche of Burmese pythons from across the system, and we showed that these generalists have both large and plastic isotopic niches, likely driven by both diet and habitat flexibility.
+
+## Abstract
+
+Invasive predators have greater effects on native prey populations when they have high dietary and habitat niche breadth. Measuring niche breadth has been historically difficult, but the isotopic niche – closely related to the Hutchinsonian ecological niche – provides a way forward. The Burmese python (*Python bivittatus*) is a successful invasive predator in southern Florida, USA, and they have negatively affected many native species in the Greater Everglades Ecosystem. We quantified the python’s isotopic niche across the landscape to understand the size of their ecological niche and how much that niche breadth was driven by diet and/or habitat. To objectively define niche size, we conducted a literature review to quantify the distribution of published isotopic niche sizes. We found that overall python niche breadth was indeed large, in the 96th percentile of literature values. Although there was low isotopic niche overlap among sampled regions (mean = 27.8%), pythons from all regions had large niches, likely driven by both diet and habitat. These findings corroborate and extend previous research on the diet and habitat use of invasive Burmese pythons, and our results indicate that isotopic niches may be an effective tool for predicting potential impacts of nonnative predators.
+
+## Data and Code
+
+Data and code will be published via USGS ScienceBase with the manuscript (currently in preparation).
